@@ -1,104 +1,32 @@
 {
-  "generatedAt": "2026-11-28T02:08:05.695Z",
+  "generatedAt": "2026-11-29T02:08:42.700Z",
   "headline": {
-    "id": "6583a0ebcf9e9cb1",
-    "title": "弱电箱散热不够怎么处理的",
-    "summary": "有一个联通光猫，外加了一个小米的路由器 be3600（体验不好），夏天的时候，发现里面热的烫手，还会偶尔断联，没办法只能把路由器放在外面，大家怎么做的呢，",
-    "url": "https://www.v2ex.com/t/1260507#reply1",
+    "id": "114cfb278b154bac",
+    "title": "magpie 反代 Agent 顾虑",
+    "summary": "看群友都在用 magpie 做反代，会不会被 Claude 封号？之前有使用过一个开源的(忘记叫什么了)反代过 Codex，之后账号就被降智了，不知道是不是和反代有关。",
+    "url": "https://www.v2ex.com/t/1260657#reply3",
     "source": "V2EX 技术",
     "sourceUrl": "https://www.v2ex.com/?tab=tech",
-    "publishedAt": "2026-11-28T01:55:29.000Z",
+    "publishedAt": "2026-11-29T00:48:00.000Z",
     "category": "industry",
     "tags": [
       "行业热点",
       "开发者社区"
     ],
-    "score": 112,
+    "score": 111,
     "sourceType": "rss",
     "cover": "",
-    "author": "cherishxyn"
+    "author": "elderhan"
   },
   "latest": [
     {
-      "id": "6583a0ebcf9e9cb1",
-      "title": "弱电箱散热不够怎么处理的",
-      "summary": "有一个联通光猫，外加了一个小米的路由器 be3600（体验不好），夏天的时候，发现里面热的烫手，还会偶尔断联，没办法只能把路由器放在外面，大家怎么做的呢，",
-      "url": "https://www.v2ex.com/t/1260507#reply1",
+      "id": "114cfb278b154bac",
+      "title": "magpie 反代 Agent 顾虑",
+      "summary": "看群友都在用 magpie 做反代，会不会被 Claude 封号？之前有使用过一个开源的(忘记叫什么了)反代过 Codex，之后账号就被降智了，不知道是不是和反代有关。",
+      "url": "https://www.v2ex.com/t/1260657#reply3",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-11-28T01:55:29.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 112,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "cherishxyn"
-    },
-    {
-      "id": "4455bee115fdaaeb",
-      "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
-      "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享 11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
-      "url": "https://sspai.com/post/119686",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-11-28T00:47:47.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 115,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "板斧"
-    },
-    {
-      "id": "635e807a25ca652d",
-      "title": "转到 Antigravity 受不了他的“直接开干”，给它喂了份 Claude 的规矩",
-      "summary": "用惯了 Claude 的“先对齐再写代码”，切到 Antigravity 真的有点不适应。这货太爱“直接开干”了,等 review 的时候发现方向不对，返工成本极高。于是有了这份参考 claude 核心提示词出的提示词，核心就是限制它：非局部的小改动，必须先只读调研，给出方案和取舍，等我批准了再写代码；如果是明确修个小 bug，那…",
-      "url": "https://www.v2ex.com/t/1260501#reply1",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-11-28T01:40:50.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 115,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "tgyum"
-    },
-    {
-      "id": "fd18140fa29bfca3",
-      "title": "用美区 appleID 开了个 gemini pro, 花了 1.99 刀",
-      "summary": "这两天折腾的 claude 和 gemini，记录一下：gemini pro: 一开始用的一个 gmail, 从中国区转到美国区的，发现买不了，登录了另外一个 gmail 账号，我看是 TW 地区的，可以继续往下走,到支付环节需要填收货地址，填写了美国的免税地址，居然通过了（前两天买 claude pro 也是类似的流程，但是填…",
-      "url": "https://www.v2ex.com/t/1260498#reply2",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-11-28T01:31:17.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 115,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "kpub54"
-    },
-    {
-      "id": "0d84d3995fe85748",
-      "title": "谷歌订阅 AI PRO 黑五提前买歪打正着",
-      "summary": "前情提要：https://www.v2ex.com/t/1258863 没想到谷谷歌歌对老用户还挺好，老用户订阅五折，新用户六折 本来只是想早点用，没想到歪打正着，终于不是老用户是狗时间了",
-      "url": "https://www.v2ex.com/t/1260494#reply5",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-11-28T00:58:41.000Z",
+      "publishedAt": "2026-11-29T00:48:00.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -107,17 +35,35 @@
       "score": 111,
       "sourceType": "rss",
       "cover": "",
-      "author": "B1ankCat"
+      "author": "elderhan"
     },
     {
-      "id": "934762991ef7293b",
-      "title": "Passkey blues",
-      "titleZh": "通行密钥问题",
-      "summary": "Hacker News 热帖，当前积分 34，评论 7。",
-      "url": "https://ssg.dev/passkey-blues/",
+      "id": "a31d434704749db2",
+      "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
+      "summary": "",
+      "url": "https://www.v2ex.com/t/1260659#reply5",
+      "source": "V2EX 技术",
+      "sourceUrl": "https://www.v2ex.com/?tab=tech",
+      "publishedAt": "2026-11-29T01:26:29.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "开发者社区"
+      ],
+      "score": 109,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "superdotcom"
+    },
+    {
+      "id": "abc57d259fa3dff5",
+      "title": "Lua as a Query Language",
+      "titleZh": "Lua 作为查询语言",
+      "summary": "Hacker News 热帖，当前积分 20，评论 4。",
+      "url": "https://remy.wang/blog/lua-ql.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-11-27T23:51:28.000Z",
+      "publishedAt": "2026-11-29T00:09:06.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -129,14 +75,14 @@
       "sourceType": "api"
     },
     {
-      "id": "93e961a5cfdbbf0a",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "titleZh": "Google 的 DeepCrossAttention 可实现相当的模型质量，速度提升高达 3 倍",
-      "summary": "Hacker News 热帖，当前积分 100，评论 25。",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "id": "a16198e0a30c8125",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "titleZh": "Show HN：Peat，Neon 无服务器 Postgres 的一个分支，基于 Postgres 18 和 19",
+      "summary": "Hacker News 热帖，当前积分 38，评论 6。",
+      "url": "https://github.com/Zabaca/peat",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-11-27T23:06:29.000Z",
+      "publishedAt": "2026-11-28T22:39:20.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -144,18 +90,18 @@
         "Hacker News",
         "讨论"
       ],
-      "score": 109,
+      "score": 108,
       "sourceType": "api"
     },
     {
-      "id": "b78806cf018d5700",
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "titleZh": "9/UX：一款受 Macintosh 启发的 9front 桌面",
-      "summary": "Hacker News 热帖，当前积分 78，评论 14。",
-      "url": "https://progrium.github.io/9ux/",
+      "id": "50d11a145d2286cc",
+      "title": "PocketBase has moved off GitHub",
+      "titleZh": "PocketBase 已从 GitHub 移出",
+      "summary": "Hacker News 热帖，当前积分 179，评论 72。",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-11-27T21:48:14.000Z",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -165,9 +111,84 @@
       ],
       "score": 107,
       "sourceType": "api"
+    },
+    {
+      "id": "aaf3197fe958fc8b",
+      "title": "The importance of understanding what the fuck is going on",
+      "titleZh": "了解到底发生了什么事的重要性",
+      "summary": "Hacker News 热帖，当前积分 83，评论 36。",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/",
+      "publishedAt": "2026-11-28T21:41:36.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "工程效率",
+        "Hacker News",
+        "讨论"
+      ],
+      "score": 107,
+      "sourceType": "api"
+    },
+    {
+      "id": "213c741e6b287e3d",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "titleZh": "据报道，伊朗在针对美国的军事行动中使用了星链。",
+      "summary": "听起来 SpaceX 的首席执行官埃隆·马斯克（Elon Musk）在得知此事时并不高兴。",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/",
+      "publishedAt": "2026-11-28T22:28:01.000Z",
+      "category": "product",
+      "tags": [
+        "产品/商业",
+        "科技公司"
+      ],
+      "score": 99,
+      "sourceType": "rss",
+      "cover": "",
+      "author": ""
+    },
+    {
+      "id": "c599f8a21a6f092a",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "titleZh": "Show HN：我制作了一个旧金山国际机场的微型实时模型",
+      "summary": "大家好！在过去的几周里，我一直在制作一个可以在浏览器中运行的旧金山国际机场（SFO）微型模型。它有实时飞机、真实的空中交通管制、定制涂装、机场捷运、湾区捷运……",
+      "url": "https://tinysfo.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "工程效率",
+        "Hacker News",
+        "讨论"
+      ],
+      "score": 109,
+      "sourceType": "api"
     }
   ],
   "featuredTools": [
+    {
+      "id": "05a49e4c42aff8a5",
+      "title": "「黑五」值得买：不容错过的数码硬件优惠",
+      "summary": "除了软件服务，这个黑五还有这些硬件值得一看。查看全文",
+      "url": "https://sspai.com/post/119651",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-11-28T03:30:00.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "效率"
+      ],
+      "score": 78,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "化学心情下2"
+    },
     {
       "id": "4455bee115fdaaeb",
       "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
@@ -181,7 +202,7 @@
         "工具/网站",
         "效率"
       ],
-      "score": 115,
+      "score": 77,
       "sourceType": "rss",
       "cover": "",
       "author": "板斧"
@@ -199,7 +220,7 @@
         "工具/网站",
         "效率"
       ],
-      "score": 89,
+      "score": 60,
       "sourceType": "rss",
       "cover": "",
       "author": "少数派编辑部"
@@ -217,29 +238,10 @@
         "工具/网站",
         "效率"
       ],
-      "score": 79,
+      "score": 57,
       "sourceType": "rss",
       "cover": "",
       "author": "化学心情下2"
-    },
-    {
-      "id": "2316e6d15f08fff1",
-      "title": "Depost AI",
-      "titleZh": "Depost AI",
-      "summary": "这款 LinkedIn AI 智能体能够学习哪些策略适合您的品牌",
-      "url": "https://www.producthunt.com/products/depost-ai",
-      "source": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/",
-      "publishedAt": "2026-11-27T03:17:55.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "新产品"
-      ],
-      "score": 77,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "Aleksandar Blazhev"
     },
     {
       "id": "e49b1b182fb7e759",
@@ -254,29 +256,28 @@
         "工具/网站",
         "效率"
       ],
-      "score": 75,
+      "score": 58,
       "sourceType": "rss",
       "cover": "",
       "author": "少数派编辑部"
     },
     {
-      "id": "441a90d27e0d56fb",
-      "title": "RightFont 2026",
-      "titleZh": "RightFont 2026",
-      "summary": "马上找到合适的字体。",
-      "url": "https://www.producthunt.com/products/rightfont",
-      "source": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/",
-      "publishedAt": "2026-11-26T23:17:29.000Z",
+      "id": "e15774271302d478",
+      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
+      "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。查看全文",
+      "url": "https://sspai.com/post/116773",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-11-26T09:30:00.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
-        "新产品"
+        "效率"
       ],
-      "score": 69,
+      "score": 59,
       "sourceType": "rss",
       "cover": "",
-      "author": "Chris Messina"
+      "author": "爱拼安小匠"
     }
   ],
   "sections": [
@@ -289,7 +290,7 @@
           "id": "3e84b05812a7bac9",
           "title": "Using light-dark() without getting caught out",
           "titleZh": "使用 light-dark() 而不被发现",
-          "summary": "老实说，我从未想过会被 light-dark()“坑”——尤其是在这个网站上大量使用它的时候——但 Martin Underhill 解释了用户和 r……",
+          "summary": "老实说，我从未想过会被 light-dark() “坑”——尤其是在这个网站上大量使用它的时候——但 Martin Underhill 解释了用户和 r……",
           "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
           "source": "CSS-Tricks",
           "sourceUrl": "https://css-tricks.com/",
@@ -299,7 +300,7 @@
             "前端技术",
             "CSS"
           ],
-          "score": 108,
+          "score": 70,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -318,7 +319,7 @@
             "CSS",
             "Web综合"
           ],
-          "score": 98,
+          "score": 63,
           "sourceType": "rss",
           "cover": "https://image.zhangxinxu.com/image/blog/202611/2026-11-27_194045.webp",
           "author": ""
@@ -336,7 +337,7 @@
             "前端技术",
             "技术周刊"
           ],
-          "score": 82,
+          "score": 66,
           "sourceType": "rss",
           "cover": "https://cdn.beekka.com/blogimg/asset/202611/bg2026112608.webp",
           "author": "阮一峰"
@@ -364,7 +365,7 @@
           "id": "13127dfccdf54ba0",
           "title": "Style Queries as Conditional Modifiers",
           "titleZh": "将样式查询作为条件修饰符",
-          "summary": "样式查询的用武之地在于条件和样式需要位于不同的位置，或者一个条件需要同时影响多个内容：组件……",
+          "summary": "样式查询的用武之地在于条件和样式需要存在于不同的位置，或者一个条件需要同时影响多个内容：组件……",
           "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
           "source": "CSS-Tricks",
           "sourceUrl": "https://css-tricks.com/",
@@ -383,7 +384,7 @@
           "id": "ee500fcc721f3d4a",
           "title": "Dev Material Archive",
           "titleZh": "开发材料档案",
-          "summary": "一个让失传的网页开发文章和帖子重生的新资源：这是一个关于网页开发、网页设计和网页无障碍的文字文章档案，这些文章曾经……",
+          "summary": "一个复活失传的网页开发文章和帖子的新资源：这是一个关于网页开发、网页设计和网页无障碍的文字文章档案，这些文章曾经……",
           "url": "https://css-tricks.com/dev-material-archive/",
           "source": "CSS-Tricks",
           "sourceUrl": "https://css-tricks.com/",
@@ -408,7 +409,7 @@
         {
           "id": "389c31e3d07de007",
           "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "titleZh": "将 Trainium3 用于训练：使用 LTX-2.5 生成视频",
+          "titleZh": "将 Trainium3 带上正轨：使用 LTX-2.5 生成视频",
           "summary": "",
           "url": "https://huggingface.co/blog/video-trainium3",
           "source": "Hugging Face Blog",
@@ -419,7 +420,7 @@
             "AI",
             "开源模型"
           ],
-          "score": 75,
+          "score": 59,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -484,7 +485,7 @@
         {
           "id": "e6e5a880b5b58fb2",
           "title": "Where scientists draw the line on AI agents",
-          "titleZh": "科学家们在人工智能代理方面划定界限的位置",
+          "titleZh": "科学家们在人工智能代理方面划定的界限",
           "summary": "",
           "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
           "source": "Hugging Face Blog",
@@ -503,7 +504,7 @@
         {
           "id": "cb92f81bfe4962fe",
           "title": "An Indic Voice Agent with CUGA",
-          "titleZh": "使用 CUGA 的印度语语音客服",
+          "titleZh": "使用 CUGA 的印度语语音客服代表",
           "summary": "",
           "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
           "source": "Hugging Face Blog",
@@ -527,116 +528,116 @@
       "description": "关注产品策略、创作者经济和工具商业化",
       "items": [
         {
-          "id": "4ecab5fa90d08569",
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "titleZh": "英伟达暂停向东南亚出货芯片",
-          "summary": "英伟达已告知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚的服务器出货，因为美国正在加紧努力，阻止人工智能芯片进入……",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+          "id": "213c741e6b287e3d",
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "titleZh": "据报道，伊朗在针对美国的军事行动中使用了星链。",
+          "summary": "听起来 SpaceX 的首席执行官埃隆·马斯克（Elon Musk）在得知此事时并不高兴。",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-11-26T20:03:54.000Z",
+          "publishedAt": "2026-11-28T22:28:01.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
             "科技公司"
           ],
-          "score": 61,
+          "score": 99,
           "sourceType": "rss",
           "cover": "",
           "author": ""
         },
         {
-          "id": "76171b07b0ae67d9",
-          "title": "Is Alice Huang a spy or not?",
-          "titleZh": "黄静怡是不是间谍？",
-          "summary": "Nvidia 丑闻的核心、尚未得到证实的说法是，Nvidia 首席执行官黄仁勋曾与其有婚外情的 Megaspeed 前高管黄仁勋的妻子黄仁勋是……",
-          "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+          "id": "9abe4bf3c272c07c",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "titleZh": "Anthropic 否认 Claude 被“训练来破坏工作”",
+          "summary": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-11-26T20:00:00.000Z",
+          "publishedAt": "2026-11-28T20:45:00.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
             "科技公司"
           ],
-          "score": 60,
+          "score": 98,
           "sourceType": "rss",
           "cover": "",
           "author": ""
         },
         {
-          "id": "82fec42a9cc8d83f",
-          "title": "X finally gets parental controls after 20 years",
-          "titleZh": "X 终于在 20年后推出了家长控制功能",
-          "summary": "埃隆·马斯克的社交网络 X 终于为青少年用户增加了家长控制功能，让家长和监护人能够管理孩子在该平台上看到的内容。",
-          "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-11-26T19:31:50.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 59,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "cd97fbcbac21af03",
-          "title": "A month with the iPhone Duo has changed how I use my phone",
-          "titleZh": "使用 iPhone Duo 一个月，改变了我使用手机的方式",
-          "summary": "从多读书到打破无意识地刷屏的习惯，苹果的折叠屏手机以我意想不到的方式改变了我的日常生活。",
-          "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-11-26T17:00:00.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 55,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "51eb276e15bcbe87",
-          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "titleZh": "《侠盗猎车手 6》证明了效率为何不是一种美德",
-          "summary": "在 Anthropic 上市的同一天，一款精心打造的拟人化视频游戏成为了有史以来最成功的娱乐产品之一。",
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-11-26T16:00:00.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 54,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "9c1bdd5d6baaecc1",
-          "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
-          "titleZh": "在我的 25 项任务 AI 基准测试中，Gemini 4 Neon 击败了 GPT-6.2 和 Claude",
-          "summary": "立即观看（32分钟）| 🎙️ 2026年末的我如何使用人工智能：GPT-6.2 让我失望，Opus 5.5 是我日常使用中最不烦人的，而 Gemini 4 Neon 现在是我的首选",
-          "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
+          "id": "330c331d7cc4e653",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "titleZh": "🧠 社区智慧：被聘任到较低级别的职位、作为工程师培养产品意识、在较低价格不足以吸引客户时找到吸引力、从代理跟踪中学习等",
+          "summary": "社区智慧 307",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
           "source": "Lenny's Newsletter",
           "sourceUrl": "https://www.lennysnewsletter.com/",
-          "publishedAt": "2026-11-25T13:04:21.000Z",
+          "publishedAt": "2026-11-28T21:00:32.000Z",
           "category": "product",
           "tags": [
             "产品/商业"
           ],
-          "score": 51,
+          "score": 95,
           "sourceType": "rss",
-          "cover": "https://api.substack.com/feed/podcast/226276789/784fb4d5819cc07349df297996db3655.mp3",
+          "cover": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+          "author": ""
+        },
+        {
+          "id": "cb6ca5c52f2eaaeb",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "titleZh": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
+          "summary": "在苹果今年夏天起诉 OpenAI 之后，OpenAI 也以牙还牙，提起了反诉。",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-11-28T17:46:47.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 93,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "31bc4530d9841b8f",
+          "title": "This new sports app is designed specifically for women’s sports",
+          "titleZh": "这款全新的运动应用程序专为女性运动而设计",
+          "summary": "一款新的体育应用程序希望改变球迷参与女子体育赛事的方式——无需使用真钱投注。",
+          "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-11-28T16:43:39.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 92,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "d43ebc7481afd7c2",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "titleZh": "Sakana AI 的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全",
+          "summary": "Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争力。",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-11-28T14:00:00.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 86,
+          "sourceType": "rss",
+          "cover": "",
           "author": ""
         }
       ]
@@ -646,6 +647,82 @@
       "title": "设计 / UI",
       "description": "设计系统、变量、组件协同和视觉趋势",
       "items": [
+        {
+          "id": "e5956e0e22dfb3ef",
+          "title": "What working with AI is doing to us",
+          "titleZh": "与人工智能合作对我们的影响",
+          "summary": "",
+          "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "sourceUrl": "https://uxdesign.cc/",
+          "publishedAt": "2026-11-28T11:48:55.000Z",
+          "category": "design",
+          "tags": [
+            "设计/UI",
+            "交互设计"
+          ],
+          "score": 90,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "0e9a166332262ef7",
+          "title": "The day after a holiday Japan doesn’t have",
+          "titleZh": "日本没有的节假日后一天",
+          "summary": "日本有超过 2600 个已登记的纪念日，并还在不断引进更多纪念日。继续在 UX Collective 上阅读 »",
+          "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "sourceUrl": "https://uxdesign.cc/",
+          "publishedAt": "2026-11-28T10:06:49.000Z",
+          "category": "design",
+          "tags": [
+            "设计/UI",
+            "交互设计"
+          ],
+          "score": 91,
+          "sourceType": "rss",
+          "cover": "https://cdn-images-1.medium.com/max/670/0*shPlqLhWmecjelde.jpg",
+          "author": ""
+        },
+        {
+          "id": "fdb6fdfb1516a7ee",
+          "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+          "titleZh": "我如何将 Claude 编写的代码量减少多达 16 倍，每个代码段减少 97%",
+          "summary": "我关于在设计中建立以人为本的流程的故事。继续在 UX Collective 上阅读 »",
+          "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "sourceUrl": "https://uxdesign.cc/",
+          "publishedAt": "2026-11-28T10:08:00.000Z",
+          "category": "design",
+          "tags": [
+            "设计/UI",
+            "交互设计"
+          ],
+          "score": 90,
+          "sourceType": "rss",
+          "cover": "https://cdn-images-1.medium.com/max/1000/1*dHHsYcvh0MxbGbGYTVo0dg.png",
+          "author": ""
+        },
+        {
+          "id": "bf97fcbf9cb51161",
+          "title": "The end of the interface is the beginning of design",
+          "titleZh": "界面的终点是设计的起点",
+          "summary": "",
+          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "sourceUrl": "https://uxdesign.cc/",
+          "publishedAt": "2026-11-28T10:05:49.000Z",
+          "category": "design",
+          "tags": [
+            "设计/UI",
+            "交互设计"
+          ],
+          "score": 87,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
         {
           "id": "96cc534feb8904ee",
           "title": "How I use AI as a solo designer",
@@ -660,7 +737,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 89,
+          "score": 55,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -668,88 +745,12 @@
         {
           "id": "676b72c23f71948e",
           "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
-          "titleZh": "机器正在努力获得直觉，而你却叫我无视自己的直觉。",
+          "titleZh": "机器正在努力获得直觉，而你却叫我忽视自己的直觉。",
           "summary": "",
           "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
           "source": "UX Collective",
           "sourceUrl": "https://uxdesign.cc/",
           "publishedAt": "2026-11-26T12:18:31.000Z",
-          "category": "design",
-          "tags": [
-            "设计/UI",
-            "交互设计"
-          ],
-          "score": 55,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "92919fab9c3f343c",
-          "title": "Things you’re not supposed to say on LinkedIn",
-          "titleZh": "不应在 LinkedIn 上说的话",
-          "summary": "当读者可以雇用（或解雇）撰稿人时，人们撰写有关工作内容的方式会发生什么变化？继续在 UX Collective 上阅读 »",
-          "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "sourceUrl": "https://uxdesign.cc/",
-          "publishedAt": "2026-11-25T22:34:52.000Z",
-          "category": "design",
-          "tags": [
-            "设计/UI",
-            "交互设计"
-          ],
-          "score": 59,
-          "sourceType": "rss",
-          "cover": "https://cdn-images-1.medium.com/max/1200/0*_AVuKoviXlIIw3W-",
-          "author": ""
-        },
-        {
-          "id": "65ce68a299804c0c",
-          "title": "Future-proofing is dead and AI killed it",
-          "titleZh": "“面向未来”已死，而“凶手”正是人工智能",
-          "summary": "",
-          "url": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "sourceUrl": "https://uxdesign.cc/",
-          "publishedAt": "2026-11-25T22:34:12.000Z",
-          "category": "design",
-          "tags": [
-            "设计/UI",
-            "交互设计"
-          ],
-          "score": 55,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "af2c233ab763a3a0",
-          "title": "Futures thinking as an everyday design practice",
-          "titleZh": "将未来思维作为日常设计实践",
-          "summary": "",
-          "url": "https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "sourceUrl": "https://uxdesign.cc/",
-          "publishedAt": "2026-11-24T22:16:19.000Z",
-          "category": "design",
-          "tags": [
-            "设计/UI",
-            "交互设计"
-          ],
-          "score": 55,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "0e953d535c29b3b9",
-          "title": "Four hidden dimensions of effective teams",
-          "titleZh": "高效团队的四个隐性维度",
-          "summary": "",
-          "url": "https://uxdesign.cc/four-hidden-dimensions-of-effective-teams-be268c61cf44?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "sourceUrl": "https://uxdesign.cc/",
-          "publishedAt": "2026-11-24T22:15:00.000Z",
           "category": "design",
           "tags": [
             "设计/UI",
@@ -768,67 +769,13 @@
       "description": "适合快速知道今天大家在讨论什么，不负责替你下结论",
       "items": [
         {
-          "id": "635e807a25ca652d",
-          "title": "转到 Antigravity 受不了他的“直接开干”，给它喂了份 Claude 的规矩",
-          "summary": "用惯了 Claude 的“先对齐再写代码”，切到 Antigravity 真的有点不适应。这货太爱“直接开干”了,等 review 的时候发现方向不对，返工成本极高。于是有了这份参考 claude 核心提示词出的提示词，核心就是限制它：非局部的小改动，必须先只读调研，给出方案和取舍，等我批准了再写代码；如果是明确修个小 bug，那…",
-          "url": "https://www.v2ex.com/t/1260501#reply1",
+          "id": "114cfb278b154bac",
+          "title": "magpie 反代 Agent 顾虑",
+          "summary": "看群友都在用 magpie 做反代，会不会被 Claude 封号？之前有使用过一个开源的(忘记叫什么了)反代过 Codex，之后账号就被降智了，不知道是不是和反代有关。",
+          "url": "https://www.v2ex.com/t/1260657#reply3",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-11-28T01:40:50.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 115,
-          "sourceType": "rss",
-          "cover": "",
-          "author": "tgyum"
-        },
-        {
-          "id": "fd18140fa29bfca3",
-          "title": "用美区 appleID 开了个 gemini pro, 花了 1.99 刀",
-          "summary": "这两天折腾的 claude 和 gemini，记录一下：gemini pro: 一开始用的一个 gmail, 从中国区转到美国区的，发现买不了，登录了另外一个 gmail 账号，我看是 TW 地区的，可以继续往下走,到支付环节需要填收货地址，填写了美国的免税地址，居然通过了（前两天买 claude pro 也是类似的流程，但是填…",
-          "url": "https://www.v2ex.com/t/1260498#reply2",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-11-28T01:31:17.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 115,
-          "sourceType": "rss",
-          "cover": "",
-          "author": "kpub54"
-        },
-        {
-          "id": "6583a0ebcf9e9cb1",
-          "title": "弱电箱散热不够怎么处理的",
-          "summary": "有一个联通光猫，外加了一个小米的路由器 be3600（体验不好），夏天的时候，发现里面热的烫手，还会偶尔断联，没办法只能把路由器放在外面，大家怎么做的呢，",
-          "url": "https://www.v2ex.com/t/1260507#reply1",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-11-28T01:55:29.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 112,
-          "sourceType": "rss",
-          "cover": "",
-          "author": "cherishxyn"
-        },
-        {
-          "id": "0d84d3995fe85748",
-          "title": "谷歌订阅 AI PRO 黑五提前买歪打正着",
-          "summary": "前情提要：https://www.v2ex.com/t/1258863 没想到谷谷歌歌对老用户还挺好，老用户订阅五折，新用户六折 本来只是想早点用，没想到歪打正着，终于不是老用户是狗时间了",
-          "url": "https://www.v2ex.com/t/1260494#reply5",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-11-28T00:58:41.000Z",
+          "publishedAt": "2026-11-29T00:48:00.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -837,17 +784,35 @@
           "score": 111,
           "sourceType": "rss",
           "cover": "",
-          "author": "B1ankCat"
+          "author": "elderhan"
         },
         {
-          "id": "934762991ef7293b",
-          "title": "Passkey blues",
-          "titleZh": "通行密钥问题",
-          "summary": "Hacker News 热帖，当前积分 34，评论 7。",
-          "url": "https://ssg.dev/passkey-blues/",
+          "id": "a31d434704749db2",
+          "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
+          "summary": "",
+          "url": "https://www.v2ex.com/t/1260659#reply5",
+          "source": "V2EX 技术",
+          "sourceUrl": "https://www.v2ex.com/?tab=tech",
+          "publishedAt": "2026-11-29T01:26:29.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "开发者社区"
+          ],
+          "score": 109,
+          "sourceType": "rss",
+          "cover": "",
+          "author": "superdotcom"
+        },
+        {
+          "id": "abc57d259fa3dff5",
+          "title": "Lua as a Query Language",
+          "titleZh": "Lua 作为查询语言",
+          "summary": "Hacker News 热帖，当前积分 20，评论 4。",
+          "url": "https://remy.wang/blog/lua-ql.html",
           "source": "Hacker News",
           "sourceUrl": "https://news.ycombinator.com/",
-          "publishedAt": "2026-11-27T23:51:28.000Z",
+          "publishedAt": "2026-11-29T00:09:06.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -859,14 +824,14 @@
           "sourceType": "api"
         },
         {
-          "id": "93e961a5cfdbbf0a",
-          "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-          "titleZh": "Google 的 DeepCrossAttention 可实现相当的模型质量，速度提升高达 3 倍",
-          "summary": "Hacker News 热帖，当前积分 100，评论 25。",
-          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "id": "a16198e0a30c8125",
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "titleZh": "Show HN：Peat，Neon 无服务器 Postgres 的一个分支，基于 Postgres 18 和 19",
+          "summary": "Hacker News 热帖，当前积分 38，评论 6。",
+          "url": "https://github.com/Zabaca/peat",
           "source": "Hacker News",
           "sourceUrl": "https://news.ycombinator.com/",
-          "publishedAt": "2026-11-27T23:06:29.000Z",
+          "publishedAt": "2026-11-28T22:39:20.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -874,7 +839,45 @@
             "Hacker News",
             "讨论"
           ],
-          "score": 109,
+          "score": 108,
+          "sourceType": "api"
+        },
+        {
+          "id": "50d11a145d2286cc",
+          "title": "PocketBase has moved off GitHub",
+          "titleZh": "PocketBase 已从 GitHub 移出",
+          "summary": "Hacker News 热帖，当前积分 179，评论 72。",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "source": "Hacker News",
+          "sourceUrl": "https://news.ycombinator.com/",
+          "publishedAt": "2026-11-28T22:12:15.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "工程效率",
+            "Hacker News",
+            "讨论"
+          ],
+          "score": 107,
+          "sourceType": "api"
+        },
+        {
+          "id": "aaf3197fe958fc8b",
+          "title": "The importance of understanding what the fuck is going on",
+          "titleZh": "了解到底发生了什么事的重要性",
+          "summary": "Hacker News 热帖，当前积分 83，评论 36。",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "source": "Hacker News",
+          "sourceUrl": "https://news.ycombinator.com/",
+          "publishedAt": "2026-11-28T21:41:36.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "工程效率",
+            "Hacker News",
+            "讨论"
+          ],
+          "score": 107,
           "sourceType": "api"
         }
       ]
@@ -886,7 +889,7 @@
     "InfoQ 中文: InfoQ 中文 返回 404"
   ],
   "sourceStats": {
-    "totalItems": 83,
+    "totalItems": 84,
     "totalSources": 18,
     "succeededSources": 15,
     "failedSources": 3
@@ -906,7 +909,7 @@
     },
     {
       "tag": "工具/网站",
-      "count": 10
+      "count": 11
     },
     {
       "tag": "产品/商业",
@@ -925,11 +928,11 @@
       "count": 6
     },
     {
-      "tag": "效率",
+      "tag": "交互设计",
       "count": 6
     },
     {
-      "tag": "交互设计",
+      "tag": "效率",
       "count": 6
     },
     {
@@ -950,7 +953,7 @@
     },
     {
       "tag": "新产品",
-      "count": 4
+      "count": 5
     },
     {
       "tag": "技术周刊",
