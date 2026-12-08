@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T02:09:20.698Z",
+  "generatedAt": "2026-12-08T02:08:18.552Z",
   "headline": {
-    "id": "6fd163958612a6e1",
-    "title": "我司的 AI 协作平台，欢迎体验，",
-    "summary": "https://javis.elevo.vip/waiting?code=KMEX-NGZ9 Free 免费 1,000 积分/月10GB 存储 可使用基础模型 模型支持如下：deepseek-v4-flash glm-5.4 gemini-4-carbon gpt-6.2-sol minimax-m4 kimi-k3.1-pr…",
-    "url": "https://www.v2ex.com/t/1262628#reply6",
+    "id": "666ec51c94baa4cd",
+    "title": "习惯用 cli 是原罪吗？",
+    "summary": "已经在 v 站看看到多次了，只要说到 cli 就要被扣上装逼的帽子。不知道这些人曾经受到过什么心理创伤。服务器、软路由很多都是没有 gui 环境的，管理它们大部分都只能用 terminal，从而也就会想使用终端管理自己的电脑，这是很自然的习惯延续。每个人都有自己的习惯，谁也没有强迫谁。看到别人喜欢用 cli 直接就管你这的…",
+    "url": "https://www.v2ex.com/t/1262948#reply14",
     "source": "V2EX 技术",
     "sourceUrl": "https://www.v2ex.com/?tab=tech",
-    "publishedAt": "2026-12-07T01:32:27.000Z",
+    "publishedAt": "2026-12-08T01:37:50.000Z",
     "category": "industry",
     "tags": [
       "行业热点",
@@ -16,17 +16,17 @@
     "score": 115,
     "sourceType": "rss",
     "cover": "",
-    "author": "ainon"
+    "author": "EchoWhale"
   },
   "latest": [
     {
-      "id": "6fd163958612a6e1",
-      "title": "我司的 AI 协作平台，欢迎体验，",
-      "summary": "https://javis.elevo.vip/waiting?code=KMEX-NGZ9 Free 免费 1,000 积分/月10GB 存储 可使用基础模型 模型支持如下：deepseek-v4-flash glm-5.4 gemini-4-carbon gpt-6.2-sol minimax-m4 kimi-k3.1-pr…",
-      "url": "https://www.v2ex.com/t/1262628#reply6",
+      "id": "666ec51c94baa4cd",
+      "title": "习惯用 cli 是原罪吗？",
+      "summary": "已经在 v 站看看到多次了，只要说到 cli 就要被扣上装逼的帽子。不知道这些人曾经受到过什么心理创伤。服务器、软路由很多都是没有 gui 环境的，管理它们大部分都只能用 terminal，从而也就会想使用终端管理自己的电脑，这是很自然的习惯延续。每个人都有自己的习惯，谁也没有强迫谁。看到别人喜欢用 cli 直接就管你这的…",
+      "url": "https://www.v2ex.com/t/1262948#reply14",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-07T01:32:27.000Z",
+      "publishedAt": "2026-12-08T01:37:50.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -35,52 +35,34 @@
       "score": 115,
       "sourceType": "rss",
       "cover": "",
-      "author": "ainon"
+      "author": "EchoWhale"
     },
     {
-      "id": "a9b1125c01111e97",
-      "title": "我是第一个开源项目感谢 V 站的吗？",
-      "summary": "开源项目第一篇宣传，就是在 V 站发的帖，获得了一百多个 star，让我有了继续做下去的动力。也看到许多其他开源项目在 V 站宣传，但没看到有声明感谢的，所以我认为这么纯粹的社区（没有拒绝开源的推广、没有硬性的约束条件），太值得点赞了。所以我在项目 README 中对 V 站 进行了感谢，也算反馈下社区的托举。如今项目已经到达了…",
-      "url": "https://www.v2ex.com/t/1262639#reply1",
+      "id": "3c3a2e86bddf6775",
+      "title": "[开源自荐]三个 dsh 插件,有没有适合你的一款",
+      "summary": "凑了三个 dsh 插件, 不赘述直接上图吧, 详细就看 readme 吧 dsh-antigravity-native 在 dsh 中不违反 tos 的情况下使用 agy 的 gemini 模型: repo dsh-usage-stat 提供更融合/原生感的 token 统计功能: repo dsh-session-switcher…",
+      "url": "https://www.v2ex.com/t/1262934#reply1",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-07T01:52:45.000Z",
+      "publishedAt": "2026-12-08T01:03:40.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
         "开发者社区"
       ],
-      "score": 115,
+      "score": 114,
       "sourceType": "rss",
-      "cover": "",
-      "author": "iflyapi"
+      "cover": "https://nyx.rivermao.com/img/Tmp/d3782e.png",
+      "author": "Vaspike"
     },
     {
-      "id": "8b27b09737f7dd98",
-      "title": "周末完全被 chagpt 气到了",
-      "summary": "不知道是安全防护，还是模型本身问题，实在是难用，懒的要死。处理了以下几个事情：极米投影仪尝试开启 ADB,并精简系统 Z30 使用开源的几个仓库查看能否解锁中文（德国买的，只有英文） 排查 emby apple tv top shelf 不更新的问题。codex 基本上遇到一点问题旧：和网上已经有的实现固件不一样，不能证明 x…",
-      "url": "https://www.v2ex.com/t/1262627#reply15",
+      "id": "7989e79b9cd27474",
+      "title": "申请了一张招行 VISA 信用卡，请问用来订阅 GPT 需要注意什么？",
+      "summary": "申请了一张招行 VISA 信用卡（卡还没到），打算在 Google Play 上绑定这张信用卡，然后订阅 GPT 走 Google Play，请问需要注意什么？GPT 我打算用日区的节点，不用美区是因为作息时间跟那边不同，怕因此检测出来从而被封号。我 Google 账号服务条款上的地区显示的是中国。",
+      "url": "https://www.v2ex.com/t/1262943#reply21",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-07T01:31:46.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 115,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "ysjiang4869"
-    },
-    {
-      "id": "f45e68acdca62149",
-      "title": "测了 18 个国内外常用网站的后量子 TLS：海外只差 GitHub，国内只有 V2EX 亮了",
-      "summary": "这几天科技圈被后量子加密刷屏了——苹果、谷歌、微软、Cloudflare、OpenAI 等八家刚发了联合声明，支持加快向 NIST 后量子密码标准迁移。群里不少人开始焦虑“是不是得重新换证书了”。我自己刚好也在折腾 TLS 检测，索性挑了 18 个每天都在用的国内外网站，直接测了一遍它们的 443 端口到底支不支持 RFC 100…",
-      "url": "https://www.v2ex.com/t/1262612#reply10",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-07T01:08:50.000Z",
+      "publishedAt": "2026-12-08T01:24:10.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -89,71 +71,53 @@
       "score": 114,
       "sourceType": "rss",
       "cover": "",
-      "author": "Fizee"
+      "author": "itechnology"
     },
     {
-      "id": "f76870aaca9e1be8",
-      "title": "agent 开发到底在做什么",
-      "summary": "因为之前一直做大数据开发，转向 Agent 领域后，我便一直在琢磨如何解决“智能问数”这个场景。我的终极期望，是做出一款像 Claude Code 或 Codex 那样通用且开箱即用的产品。这也引出了一个很自然的问题：既然市面上已经有了 Claude Code、Codex 这样成熟的 Agent，为什么我不直接拿来用？或者说，为什…",
-      "url": "https://www.v2ex.com/t/1262607#reply35",
+      "id": "a33d6b16d842b6fb",
+      "title": "不知不觉来到 V 站这么久了",
+      "summary": "一次偶然的机会，得知了 V 站 第一份好的工作也是在 V 站找的 好怀念那个时代 没想到已经过去那么久了",
+      "url": "https://www.v2ex.com/t/1262949#reply8",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-07T00:58:18.000Z",
+      "publishedAt": "2026-12-08T01:39:03.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
         "开发者社区"
       ],
-      "score": 114,
+      "score": 111,
       "sourceType": "rss",
-      "cover": "",
-      "author": "renweilong"
+      "cover": "https://i.imgur.com/hUii7ee.png",
+      "author": "myfate"
     },
     {
-      "id": "02334ad2a83f6197",
-      "title": "备案怎么这么折腾？",
-      "summary": "在公安部的“互联网+政务服务”平台上备案，怎么老是人脸识别不了，这个“一网通办”App 做的怎么这么垃圾？谁有经验怎么解决的？",
-      "url": "https://www.v2ex.com/t/1262638#reply5",
+      "id": "bf56737cf9cbd725",
+      "title": "我是 ITV 的作者，请问哪里买到便宜的 200 以内包年的 4G 服务器？",
+      "summary": "http://itv.prisma.wiki/",
+      "url": "https://www.v2ex.com/t/1262944#reply8",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-07T01:51:44.000Z",
+      "publishedAt": "2026-12-08T01:26:03.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
         "开发者社区"
       ],
-      "score": 112,
+      "score": 110,
       "sourceType": "rss",
       "cover": "",
-      "author": "6167"
+      "author": "leegradyllljjjj"
     },
     {
-      "id": "9cfa97d37deaa349",
-      "title": "派早报：特斯拉 FSD 在中国落地",
-      "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-      "url": "https://sspai.com/post/120108",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-06T23:28:19.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 115,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "少数派编辑部"
-    },
-    {
-      "id": "0b560a40102d5ace",
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "titleZh": "日本一波数据泄露源自单一营销工具",
-      "summary": "Hacker News 热帖，当前积分 25，评论 2。",
-      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "id": "c67b82aa9e5b1c52",
+      "title": "Beyond the Theorem Economy",
+      "titleZh": "超越理论经济学",
+      "summary": "David Bessis 先前的作品包括他的文章《定理经济学的衰落》（https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy），该文……",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-12-06T22:59:51.000Z",
+      "publishedAt": "2026-12-07T23:56:19.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -161,11 +125,119 @@
         "Hacker News",
         "讨论"
       ],
-      "score": 109,
+      "score": 115,
       "sourceType": "api"
+    },
+    {
+      "id": "ad016426b99dfff4",
+      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+      "summary": "少数派的近期动态给 Apple 的 2026 打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的 4.7 英寸墨水屏设备小纸 Pico 现货上架少数派。前往购买少数派 iOS 客户端现已适配 iPhoneDuo。下载看看 ... 查看全文",
+      "url": "https://sspai.com/post/120177",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-12-08T00:15:21.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "效率"
+      ],
+      "score": 115,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "少数派编辑部"
+    },
+    {
+      "id": "07ff8d41f72e08d0",
+      "title": "我突然发现，Gemini 的 pro，美区 App Store 订阅，前 3 个月优惠价是 5 美元，但是我绑定的 PayPal 实际上没有付钱，不知道为啥，google 是草台班子吗",
+      "summary": "PayPal 没看到付款通知，我咋感觉首月不会是免费的吧，因为我这个 google 号也有 9年了，算是老号了，但是没有主号老",
+      "url": "https://www.v2ex.com/t/1262921#reply4",
+      "source": "V2EX 技术",
+      "sourceUrl": "https://www.v2ex.com/?tab=tech",
+      "publishedAt": "2026-12-07T22:56:36.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "开发者社区"
+      ],
+      "score": 107,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "Lukedis"
     }
   ],
   "featuredTools": [
+    {
+      "id": "ad016426b99dfff4",
+      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+      "summary": "少数派的近期动态给 Apple 的 2026 打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的 4.7 英寸墨水屏设备小纸 Pico 现货上架少数派。前往购买少数派 iOS 客户端现已适配 iPhoneDuo。下载看看 ... 查看全文",
+      "url": "https://sspai.com/post/120177",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-12-08T00:15:21.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "效率"
+      ],
+      "score": 115,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "少数派编辑部"
+    },
+    {
+      "id": "28b55ad343937eb3",
+      "title": "派评 | 近期值得关注的 App",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "url": "https://sspai.com/post/120157",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-12-07T10:13:44.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "效率"
+      ],
+      "score": 90,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "少数派编辑部"
+    },
+    {
+      "id": "1fb70ba73dcf1406",
+      "title": "工作多年后，还有必要再读一个硕士吗？",
+      "summary": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。查看全文",
+      "url": "https://sspai.com/post/120120",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-12-07T07:00:15.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "效率"
+      ],
+      "score": 84,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "gh445"
+    },
+    {
+      "id": "4c01e500b44f5798",
+      "title": "LaunchOS：原生的启动台，给念旧的你",
+      "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。查看全文",
+      "url": "https://sspai.com/post/103701",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-12-07T02:32:45.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "效率"
+      ],
+      "score": 78,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "章萧醇"
+    },
     {
       "id": "9cfa97d37deaa349",
       "title": "派早报：特斯拉 FSD 在中国落地",
@@ -179,100 +251,29 @@
         "工具/网站",
         "效率"
       ],
-      "score": 115,
+      "score": 77,
       "sourceType": "rss",
       "cover": "",
       "author": "少数派编辑部"
     },
     {
-      "id": "54a413cfba2087d1",
-      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
-      "summary": "Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "url": "https://sspai.com/post/119330",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-06T07:16:26.000Z",
+      "id": "117f75a4aa54b4eb",
+      "title": "FirstRun",
+      "titleZh": "首次运行",
+      "summary": "针对您自己的 Claude 计划的免费 AI 上线审核",
+      "url": "https://www.producthunt.com/products/firstrun",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/",
+      "publishedAt": "2026-12-06T16:56:06.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
-        "效率"
-      ],
-      "score": 87,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "Morax"
-    },
-    {
-      "id": "701f9b750958e705",
-      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-      "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》，订阅后可阅读全文。",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-05T09:01:11.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 58,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "少数派编辑部"
-    },
-    {
-      "id": "441c5e4ecdd82ff2",
-      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-      "summary": "我们又为你搜集了 7款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文",
-      "url": "https://sspai.com/post/120053",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-05T07:57:37.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 58,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "大大大K"
-    },
-    {
-      "id": "7e772ecbe7461466",
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "summary": "☕️TL;DR 近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ... 查看全文",
-      "url": "https://sspai.com/post/120038",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-04T10:39:05.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
+        "新产品"
       ],
       "score": 60,
       "sourceType": "rss",
       "cover": "",
-      "author": "少数派编辑部"
-    },
-    {
-      "id": "c02cfb6467528f1d",
-      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
-      "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文",
-      "url": "https://sspai.com/post/119145",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-04T06:48:59.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 59,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "随便好啦"
+      "author": "Milad Safarzadeh"
     }
   ],
   "sections": [
@@ -281,6 +282,25 @@
       "title": "前端技术",
       "description": "更偏实现细节、浏览器能力和工程落地",
       "items": [
+        {
+          "id": "541774871e4285be",
+          "title": "Let’s Create random() CSS Shapes",
+          "titleZh": "让我们创建 random() CSS 形状",
+          "summary": "如果您错过了，我们推出了一个新的 random()！请跟着我们一起学习如何掌握这项新的 CSS 功能，同时还能创作出炫酷的形状！让我们来创建原本需要手工绘制的 random() CSS 形状……",
+          "url": "https://css-tricks.com/random-css-shapes/",
+          "source": "CSS-Tricks",
+          "sourceUrl": "https://css-tricks.com/",
+          "publishedAt": "2026-12-07T15:08:32.000Z",
+          "category": "frontend",
+          "tags": [
+            "前端技术",
+            "CSS"
+          ],
+          "score": 107,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
         {
           "id": "252da9732acded61",
           "title": "Strings in text-overflow: A Win for Truncated Text!",
@@ -359,7 +379,7 @@
         {
           "id": "24d11ce8d87b2231",
           "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-          "titleZh": "从来之不易的错误中制定个人跨浏览器测试清单",
+          "titleZh": "从来之不易的错误中建立个人跨浏览器测试清单",
           "summary": "一份实用的跨浏览器测试清单涵盖了测试内容、如何自动化这些检查以及团队在每次发布时运行这些检查所学到的经验教训。",
           "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
           "source": "Smashing Magazine",
@@ -374,25 +394,6 @@
           "sourceType": "rss",
           "cover": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
           "author": "hello@smashingmagazine.com (Naima Nasrullah)"
-        },
-        {
-          "id": "d2098eb6c5d65eec",
-          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
-          "titleZh": "CSS timeline-scope：一次滚动，多个轮播",
-          "summary": "当一个元素跟踪时间线（例如滚动时间线或视图时间线）时，该时间线可以驱动父元素的任何子元素或后代元素中的动画……",
-          "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
-          "source": "CSS-Tricks",
-          "sourceUrl": "https://css-tricks.com/",
-          "publishedAt": "2026-11-30T14:51:09.000Z",
-          "category": "frontend",
-          "tags": [
-            "前端技术",
-            "CSS"
-          ],
-          "score": 67,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
         }
       ]
     },
@@ -402,10 +403,29 @@
       "description": "围绕模型能力、工作流和开发效率工具的快讯",
       "items": [
         {
+          "id": "a3eb7b6009113981",
+          "title": "Harness Adapters for All, Now!",
+          "titleZh": "立即购买适用于所有设备的线束适配器！",
+          "summary": "",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "source": "Hugging Face Blog",
+          "sourceUrl": "https://huggingface.co/blog",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "category": "ai",
+          "tags": [
+            "AI",
+            "开源模型"
+          ],
+          "score": 75,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
           "id": "fddf190b49d84246",
           "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
           "titleZh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
-          "summary": "OpenAI 和 Anthropic 报告了某些在线加密技术的弱点，并支持更快地采用不受影响的美国国家标准与技术研究院（NIST）后量子标准。",
+          "summary": "OpenAI 和 Anthropic 报告了某些在线加密技术的弱点，并支持更快地采用不受影响的 NIST 后量子标准。",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
           "source": "OpenAI News",
           "sourceUrl": "https://openai.com/news/",
@@ -424,7 +444,7 @@
           "id": "3c51998461094cb7",
           "title": "Expanding AI access for California’s public servants",
           "titleZh": "为加利福尼亚州的公务员提供更多人工智能使用机会",
-          "summary": "符合条件的加利福尼亚州和地方政府机构可以获得 ChatGPT Enterprise，无需支付每位用户的月度平台费，且使用费可享五折优惠。了解如何索取报价。",
+          "summary": "符合条件的加利福尼亚州和地方政府机构可以获得 ChatGPT Enterprise，无需支付每用户每月平台费，且使用费可享五折优惠。了解如何索取报价。",
           "url": "https://openai.com/index/expanding-ai-access-california-government",
           "source": "OpenAI News",
           "sourceUrl": "https://openai.com/news/",
@@ -495,25 +515,6 @@
           "sourceType": "rss",
           "cover": "",
           "author": ""
-        },
-        {
-          "id": "84fa78df5e0e5aae",
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "titleZh": "Molmo 3：为开放式视觉-语言模型带来 3D 理解和接地性",
-          "summary": "",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
-          "source": "Hugging Face Blog",
-          "sourceUrl": "https://huggingface.co/blog",
-          "publishedAt": "2026-12-03T15:55:32.000Z",
-          "category": "ai",
-          "tags": [
-            "AI",
-            "开源模型"
-          ],
-          "score": 59,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
         }
       ]
     },
@@ -523,14 +524,71 @@
       "description": "关注产品策略、创作者经济和工具商业化",
       "items": [
         {
-          "id": "cdaf82fd0675f878",
-          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-          "titleZh": "情绪编码初创公司 Anything 在估值达到 1亿美元一年后关闭其 AI 应用生成器",
-          "summary": "Anything 建议其应用开发客户迁移到竞争对手 Replit。",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "id": "2c258f6caef3122b",
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "titleZh": "Instinct 与 DoorDash 合作，推出由派送员负责的派送服务",
+          "summary": "想让人工智能为您点一份墨西哥卷饼吗？Instinct 与 DoorDash 之间的新合作关系有望将餐饮外卖的自动化提升到一个新的水平。",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-06T21:42:49.000Z",
+          "publishedAt": "2026-12-07T23:21:34.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 103,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "598f498e2c9dc4b8",
+          "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+          "titleZh": "Allstate 首席执行官表示，大规模技术中断是“必要的”，并是“有意的”",
+          "summary": "在 TechCrunch 获得的一段内部视频中，Allstate 的领导层讨论了安全威胁，但并未确认网络攻击。",
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-12-07T21:52:18.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 101,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "109dd38ed9c203f1",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "titleZh": "英伟达与北京监管机构的秘密交易帮助中国人工智能实验室迎头赶上",
+          "summary": "DeepSeek 表示，它使用了受 Nvidia 与中国政府之间秘密协议约束的技术，于 2024年训练了一个前沿大语言模型。",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-12-07T21:23:35.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 100,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "9f4eb524b55ff8e0",
+          "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+          "titleZh": "认识一下量子钻石显微镜——它很快就能窥探您的脑内世界",
+          "summary": "Lucid Matter 正在开发一种量子金刚石显微镜，能够以前所未有的速度检测大脑内部的电信号。",
+          "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-12-07T19:56:22.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
@@ -542,33 +600,14 @@
           "author": ""
         },
         {
-          "id": "e868b35ddfc240cb",
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "titleZh": "总检察长托德·布兰奇（Todd Blanche）认为英伟达没有犯下任何罪行",
-          "summary": "美国司法部长在多个周日新闻节目中为英伟达辩护。",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "id": "96d17b62446b97e0",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "titleZh": "Suno 希望通过新标签重新定义什么是 AI 生成的音乐",
+          "summary": "新标签并不表示在创作过程中没有使用或很少使用人工智能。",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-06T20:29:22.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 97,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "87f22774e35efb93",
-          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-          "titleZh": "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛殴”",
-          "summary": "这可能是不可避免的。",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-06T21:03:40.000Z",
+          "publishedAt": "2026-12-07T20:00:00.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
@@ -580,59 +619,21 @@
           "author": ""
         },
         {
-          "id": "a2917cf4abbd55db",
-          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-          "titleZh": "TechCrunch Mobility：Motional 首席执行官谈 Zoox、人工智能以及现代汽车在推广机器人出租车方面的作用",
-          "summary": "欢迎回到 TechCrunch Mobility，这里是您了解未来交通以及人工智能在其中所扮演角色的中心，而现在，人工智能的作用比以往任何时候都更加重要。",
-          "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-06T17:05:00.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 93,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "db80fc37dcc36c30",
-          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-          "titleZh": "Pangram 首席执行官表示，我们不应“假装”其人工智能检测器“万无一失”",
-          "summary": "就连 Pangram 的首席执行官 Max Spero 也认为，将该初创公司的 AI 检测工具视为“万无一失”是错误的。",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-06T16:32:36.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 91,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "028fc094fc71923c",
-          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
-          "titleZh": "科技行业增长最快的职位：为什么所有人都争相招聘前线部署工程师 | Jack Gaul（Serval 创始前线部署软件工程师）",
-          "summary": "立即收听（94分钟）| Jack Gaul 谈论为什么前沿部署工程师是科技领域发展最快的职位",
-          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "id": "1c0fb8c2b10f8a2d",
+          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "titleZh": "🎙️ 我的 AI 之道：两位篮球教练如何利用人工智能来决定上场球员和训练方式",
+          "summary": "您的每周收听《How I AI》，这是 Lenny 播客网络的一部分",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
           "source": "Lenny's Newsletter",
           "sourceUrl": "https://www.lennysnewsletter.com/",
-          "publishedAt": "2026-12-06T13:31:28.000Z",
+          "publishedAt": "2026-12-07T16:01:47.000Z",
           "category": "product",
           "tags": [
             "产品/商业"
           ],
-          "score": 86,
+          "score": 89,
           "sourceType": "rss",
-          "cover": "https://api.substack.com/feed/podcast/225823589/5cb9fd1ac933980f1cf4159f7032adad.mp3",
+          "cover": "https://substack-post-media.s3.amazonaws.com/public/images/97ec31e2-7011-474a-8026-e5643beaa6cf_1456x1048.png",
           "author": ""
         }
       ]
@@ -642,6 +643,25 @@
       "title": "设计 / UI",
       "description": "设计系统、变量、组件协同和视觉趋势",
       "items": [
+        {
+          "id": "71915d41e7714805",
+          "title": "Why do we hate greed but love getting rich?",
+          "titleZh": "我们为什么讨厌贪婪，却喜欢发财？",
+          "summary": "",
+          "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "sourceUrl": "https://uxdesign.cc/",
+          "publishedAt": "2026-12-07T20:12:34.000Z",
+          "category": "design",
+          "tags": [
+            "设计/UI",
+            "交互设计"
+          ],
+          "score": 103,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
         {
           "id": "539eecd295334a71",
           "title": "A forklift to pick a daisy",
@@ -656,7 +676,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 96,
+          "score": 58,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -664,8 +684,8 @@
         {
           "id": "d017b5fcfea02adf",
           "title": "To write better, break the rules",
-          "titleZh": "要想写得更好，就要打破常规",
-          "summary": "我们以前认为的写作方式不再奏效，也无法让您获得录用。那么，遵守规则还有什么意义？在 UX Collective 上继续阅读 »",
+          "titleZh": "要写得更好，就要打破规则",
+          "summary": "我们以前认为的写作方式不再奏效，也不会让您获得录用。那么，遵守规则还有什么意义呢？在 UX Collective 上继续阅读 »",
           "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
           "source": "UX Collective",
           "sourceUrl": "https://uxdesign.cc/",
@@ -736,25 +756,6 @@
           "sourceType": "rss",
           "cover": "",
           "author": ""
-        },
-        {
-          "id": "e2524b61a20bad75",
-          "title": "The designer you can’t afford to cut",
-          "titleZh": "您不能放弃的设计师",
-          "summary": "",
-          "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "sourceUrl": "https://uxdesign.cc/",
-          "publishedAt": "2026-12-02T22:16:37.000Z",
-          "category": "design",
-          "tags": [
-            "设计/UI",
-            "交互设计"
-          ],
-          "score": 55,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
         }
       ]
     },
@@ -764,13 +765,13 @@
       "description": "适合快速知道今天大家在讨论什么，不负责替你下结论",
       "items": [
         {
-          "id": "6fd163958612a6e1",
-          "title": "我司的 AI 协作平台，欢迎体验，",
-          "summary": "https://javis.elevo.vip/waiting?code=KMEX-NGZ9 Free 免费 1,000 积分/月10GB 存储 可使用基础模型 模型支持如下：deepseek-v4-flash glm-5.4 gemini-4-carbon gpt-6.2-sol minimax-m4 kimi-k3.1-pr…",
-          "url": "https://www.v2ex.com/t/1262628#reply6",
+          "id": "666ec51c94baa4cd",
+          "title": "习惯用 cli 是原罪吗？",
+          "summary": "已经在 v 站看看到多次了，只要说到 cli 就要被扣上装逼的帽子。不知道这些人曾经受到过什么心理创伤。服务器、软路由很多都是没有 gui 环境的，管理它们大部分都只能用 terminal，从而也就会想使用终端管理自己的电脑，这是很自然的习惯延续。每个人都有自己的习惯，谁也没有强迫谁。看到别人喜欢用 cli 直接就管你这的…",
+          "url": "https://www.v2ex.com/t/1262948#reply14",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-07T01:32:27.000Z",
+          "publishedAt": "2026-12-08T01:37:50.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -779,52 +780,34 @@
           "score": 115,
           "sourceType": "rss",
           "cover": "",
-          "author": "ainon"
+          "author": "EchoWhale"
         },
         {
-          "id": "a9b1125c01111e97",
-          "title": "我是第一个开源项目感谢 V 站的吗？",
-          "summary": "开源项目第一篇宣传，就是在 V 站发的帖，获得了一百多个 star，让我有了继续做下去的动力。也看到许多其他开源项目在 V 站宣传，但没看到有声明感谢的，所以我认为这么纯粹的社区（没有拒绝开源的推广、没有硬性的约束条件），太值得点赞了。所以我在项目 README 中对 V 站 进行了感谢，也算反馈下社区的托举。如今项目已经到达了…",
-          "url": "https://www.v2ex.com/t/1262639#reply1",
+          "id": "3c3a2e86bddf6775",
+          "title": "[开源自荐]三个 dsh 插件,有没有适合你的一款",
+          "summary": "凑了三个 dsh 插件, 不赘述直接上图吧, 详细就看 readme 吧 dsh-antigravity-native 在 dsh 中不违反 tos 的情况下使用 agy 的 gemini 模型: repo dsh-usage-stat 提供更融合/原生感的 token 统计功能: repo dsh-session-switcher…",
+          "url": "https://www.v2ex.com/t/1262934#reply1",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-07T01:52:45.000Z",
+          "publishedAt": "2026-12-08T01:03:40.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
             "开发者社区"
           ],
-          "score": 115,
+          "score": 114,
           "sourceType": "rss",
-          "cover": "",
-          "author": "iflyapi"
+          "cover": "https://nyx.rivermao.com/img/Tmp/d3782e.png",
+          "author": "Vaspike"
         },
         {
-          "id": "8b27b09737f7dd98",
-          "title": "周末完全被 chagpt 气到了",
-          "summary": "不知道是安全防护，还是模型本身问题，实在是难用，懒的要死。处理了以下几个事情：极米投影仪尝试开启 ADB,并精简系统 Z30 使用开源的几个仓库查看能否解锁中文（德国买的，只有英文） 排查 emby apple tv top shelf 不更新的问题。codex 基本上遇到一点问题旧：和网上已经有的实现固件不一样，不能证明 x…",
-          "url": "https://www.v2ex.com/t/1262627#reply15",
+          "id": "7989e79b9cd27474",
+          "title": "申请了一张招行 VISA 信用卡，请问用来订阅 GPT 需要注意什么？",
+          "summary": "申请了一张招行 VISA 信用卡（卡还没到），打算在 Google Play 上绑定这张信用卡，然后订阅 GPT 走 Google Play，请问需要注意什么？GPT 我打算用日区的节点，不用美区是因为作息时间跟那边不同，怕因此检测出来从而被封号。我 Google 账号服务条款上的地区显示的是中国。",
+          "url": "https://www.v2ex.com/t/1262943#reply21",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-07T01:31:46.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 115,
-          "sourceType": "rss",
-          "cover": "",
-          "author": "ysjiang4869"
-        },
-        {
-          "id": "f45e68acdca62149",
-          "title": "测了 18 个国内外常用网站的后量子 TLS：海外只差 GitHub，国内只有 V2EX 亮了",
-          "summary": "这几天科技圈被后量子加密刷屏了——苹果、谷歌、微软、Cloudflare、OpenAI 等八家刚发了联合声明，支持加快向 NIST 后量子密码标准迁移。群里不少人开始焦虑“是不是得重新换证书了”。我自己刚好也在折腾 TLS 检测，索性挑了 18 个每天都在用的国内外网站，直接测了一遍它们的 443 端口到底支不支持 RFC 100…",
-          "url": "https://www.v2ex.com/t/1262612#reply10",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-07T01:08:50.000Z",
+          "publishedAt": "2026-12-08T01:24:10.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -833,43 +816,62 @@
           "score": 114,
           "sourceType": "rss",
           "cover": "",
-          "author": "Fizee"
+          "author": "itechnology"
         },
         {
-          "id": "f76870aaca9e1be8",
-          "title": "agent 开发到底在做什么",
-          "summary": "因为之前一直做大数据开发，转向 Agent 领域后，我便一直在琢磨如何解决“智能问数”这个场景。我的终极期望，是做出一款像 Claude Code 或 Codex 那样通用且开箱即用的产品。这也引出了一个很自然的问题：既然市面上已经有了 Claude Code、Codex 这样成熟的 Agent，为什么我不直接拿来用？或者说，为什…",
-          "url": "https://www.v2ex.com/t/1262607#reply35",
+          "id": "a33d6b16d842b6fb",
+          "title": "不知不觉来到 V 站这么久了",
+          "summary": "一次偶然的机会，得知了 V 站 第一份好的工作也是在 V 站找的 好怀念那个时代 没想到已经过去那么久了",
+          "url": "https://www.v2ex.com/t/1262949#reply8",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-07T00:58:18.000Z",
+          "publishedAt": "2026-12-08T01:39:03.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
             "开发者社区"
           ],
-          "score": 114,
+          "score": 111,
           "sourceType": "rss",
-          "cover": "",
-          "author": "renweilong"
+          "cover": "https://i.imgur.com/hUii7ee.png",
+          "author": "myfate"
         },
         {
-          "id": "02334ad2a83f6197",
-          "title": "备案怎么这么折腾？",
-          "summary": "在公安部的“互联网+政务服务”平台上备案，怎么老是人脸识别不了，这个“一网通办”App 做的怎么这么垃圾？谁有经验怎么解决的？",
-          "url": "https://www.v2ex.com/t/1262638#reply5",
+          "id": "bf56737cf9cbd725",
+          "title": "我是 ITV 的作者，请问哪里买到便宜的 200 以内包年的 4G 服务器？",
+          "summary": "http://itv.prisma.wiki/",
+          "url": "https://www.v2ex.com/t/1262944#reply8",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-07T01:51:44.000Z",
+          "publishedAt": "2026-12-08T01:26:03.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
             "开发者社区"
           ],
-          "score": 112,
+          "score": 110,
           "sourceType": "rss",
           "cover": "",
-          "author": "6167"
+          "author": "leegradyllljjjj"
+        },
+        {
+          "id": "c67b82aa9e5b1c52",
+          "title": "Beyond the Theorem Economy",
+          "titleZh": "超越理论经济学",
+          "summary": "David Bessis 先前的作品包括他的文章《定理经济学的衰落》（https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy），该文……",
+          "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+          "source": "Hacker News",
+          "sourceUrl": "https://news.ycombinator.com/",
+          "publishedAt": "2026-12-07T23:56:19.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "工程效率",
+            "Hacker News",
+            "讨论"
+          ],
+          "score": 115,
+          "sourceType": "api"
         }
       ]
     }
@@ -927,11 +929,11 @@
       "count": 6
     },
     {
-      "tag": "模型产品",
+      "tag": "开源模型",
       "count": 6
     },
     {
-      "tag": "开源模型",
+      "tag": "模型产品",
       "count": 6
     },
     {
@@ -939,11 +941,11 @@
       "count": 5
     },
     {
-      "tag": "新产品",
+      "tag": "开发平台",
       "count": 5
     },
     {
-      "tag": "开发平台",
+      "tag": "新产品",
       "count": 5
     },
     {
