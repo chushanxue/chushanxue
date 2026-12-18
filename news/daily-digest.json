@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T02:07:43.267Z",
+  "generatedAt": "2026-12-18T02:07:51.184Z",
   "headline": {
-    "id": "cd1ca46bae92000f",
-    "title": "美区官方买礼品卡的收据/发票，能写公司抬头吗？",
-    "summary": "公司每个月1000 的 AI 报销额度，但是需要带公司带头的收据/发票。我一直都是在 PockytShop 买的，现在 PockytShop 不卖礼品卡了，准备去苹果官网买，但是不确定能不能报销。",
-    "url": "https://www.v2ex.com/t/1265355#reply0",
+    "id": "e40584b5af37a1a8",
+    "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
+    "summary": "早上我让 codex 看一下 ds 写的代码，review 一下，结果一下就干了 5小时的 30%额度。太恐怖了。出现的问题修复一下，结果直接 5小时见底。我还是用的 6.3 的最低档。",
+    "url": "https://www.v2ex.com/t/1265604#reply9",
     "source": "V2EX 技术",
     "sourceUrl": "https://www.v2ex.com/?tab=tech",
-    "publishedAt": "2026-12-17T02:00:50.000Z",
+    "publishedAt": "2026-12-18T01:41:37.000Z",
     "category": "industry",
     "tags": [
       "行业热点",
@@ -16,17 +16,17 @@
     "score": 113,
     "sourceType": "rss",
     "cover": "",
-    "author": "ldlood"
+    "author": "qxmqh"
   },
   "latest": [
     {
-      "id": "cd1ca46bae92000f",
-      "title": "美区官方买礼品卡的收据/发票，能写公司抬头吗？",
-      "summary": "公司每个月1000 的 AI 报销额度，但是需要带公司带头的收据/发票。我一直都是在 PockytShop 买的，现在 PockytShop 不卖礼品卡了，准备去苹果官网买，但是不确定能不能报销。",
-      "url": "https://www.v2ex.com/t/1265355#reply0",
+      "id": "e40584b5af37a1a8",
+      "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
+      "summary": "早上我让 codex 看一下 ds 写的代码，review 一下，结果一下就干了 5小时的 30%额度。太恐怖了。出现的问题修复一下，结果直接 5小时见底。我还是用的 6.3 的最低档。",
+      "url": "https://www.v2ex.com/t/1265604#reply9",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-17T02:00:50.000Z",
+      "publishedAt": "2026-12-18T01:41:37.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -35,16 +35,128 @@
       "score": 113,
       "sourceType": "rss",
       "cover": "",
-      "author": "ldlood"
+      "author": "qxmqh"
     },
     {
-      "id": "8ddeca1ee0d61b0f",
-      "title": "AI 提高了工作效率，但没有产出更多的东西，是否证明大多数程序员的工作就是毫无价值的？",
-      "summary": "回顾了我工作 8年以来所做的内容，最终实际上线并有真人使用的代码可能不到百分之一",
-      "url": "https://www.v2ex.com/t/1265359#reply0",
+      "id": "0a0dae5cece034d5",
+      "title": "一觉醒来，全公司的账号全部被封.....",
+      "summary": "",
+      "url": "https://www.v2ex.com/t/1265609#reply6",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-17T02:04:12.000Z",
+      "publishedAt": "2026-12-18T01:50:37.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "开发者社区"
+      ],
+      "score": 109,
+      "sourceType": "rss",
+      "cover": "https://i.imgur.com/t0c82kB.png",
+      "author": "leegradyllljjjj"
+    },
+    {
+      "id": "b3d7f5b956666054",
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "source": "阮一峰的网络日志",
+      "sourceUrl": "https://www.ruanyifeng.com/blog/",
+      "publishedAt": "2026-12-18T00:12:18.000Z",
+      "category": "frontend",
+      "tags": [
+        "前端技术",
+        "技术周刊"
+      ],
+      "score": 120,
+      "sourceType": "rss",
+      "cover": "https://cdn.beekka.com/blogimg/asset/202612/bg2026121719.webp",
+      "author": "阮一峰"
+    },
+    {
+      "id": "c029d09cb81fe6fa",
+      "title": "Claude：Your account is on hold",
+      "titleZh": "Claude：您的账号已暂停使用",
+      "summary": "12-17 晚 10:50，打开 Claude 客户端发现提示账号被停用，登录网页也是这个错误 一直是 App Store 来订阅的 然后翻邮件，先是看到一封 apple 的帳單問題邮件(12月17日周四 20:32)：你的付款方式發生問題，可能會導致你無法續訂此訂閱項目。為確保能繼續享有你的服務，請更新你的付款資訊。应该是…",
+      "url": "https://www.v2ex.com/t/1265591#reply14",
+      "source": "V2EX 技术",
+      "sourceUrl": "https://www.v2ex.com/?tab=tech",
+      "publishedAt": "2026-12-18T00:52:23.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "开发者社区"
+      ],
+      "score": 114,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "elderhan"
+    },
+    {
+      "id": "498b800df825cdf9",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "titleZh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot 日的其他问题",
+      "summary": "获取 GitHub Copilot Day 上您最关心问题的答案，包括 Copilot Fusion 如何选择模型、如何微调代码评审、如何构建自动化以及如何控制 AI 成本……",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "sourceUrl": "https://github.blog/",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "开发平台"
+      ],
+      "score": 112,
+      "sourceType": "rss",
+      "cover": "",
+      "author": ""
+    },
+    {
+      "id": "434295a5ea1ebc54",
+      "title": "Mathocalypse Tracker",
+      "titleZh": "数学启示录追踪器",
+      "summary": "Hacker News 热帖，当前积分 51，评论 29。",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/",
+      "publishedAt": "2026-12-18T00:33:39.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "工程效率",
+        "Hacker News",
+        "讨论"
+      ],
+      "score": 111,
+      "sourceType": "api"
+    },
+    {
+      "id": "717b455d4c9670f6",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "titleZh": "Π1：拓宽身体自主的视野",
+      "summary": "Hacker News 热帖，当前积分 28，评论 4。",
+      "url": "https://www.pi.website/blog/pi1",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/",
+      "publishedAt": "2026-12-18T00:32:18.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "工程效率",
+        "Hacker News",
+        "讨论"
+      ],
+      "score": 111,
+      "sourceType": "api"
+    },
+    {
+      "id": "f825b6c04194569c",
+      "title": "gpt 咋在今天重置了",
+      "summary": "我的自然重置日是在周六，本来计划好工作日每天用 20%额度，刚才发现额度被重置了，本来留给今天的额度还没开始用，这提前一天重置有啥意义，打乱工作计划还吞额度",
+      "url": "https://www.v2ex.com/t/1265596#reply22",
+      "source": "V2EX 技术",
+      "sourceUrl": "https://www.v2ex.com/?tab=tech",
+      "publishedAt": "2026-12-18T01:22:09.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -53,147 +165,18 @@
       "score": 111,
       "sourceType": "rss",
       "cover": "",
-      "author": "duanxianze"
-    },
-    {
-      "id": "cfe9c822c32a6a27",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "titleZh": "Meta 的 Muse 现在可以制作图像和视频，所以要做好迎接假期 AI 垃圾的准备",
-      "summary": "Meta 的 Muse 智能体用户现在可以生成图像和视频，并在社交媒体巨头的各种应用程序中分享。",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "category": "product",
-      "tags": [
-        "产品/商业",
-        "科技公司"
-      ],
-      "score": 106,
-      "sourceType": "rss",
-      "cover": "",
-      "author": ""
-    },
-    {
-      "id": "2e7572b142e68b1a",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "titleZh": "告诉 HN：加拿大刚刚通过了破坏隐私的 C-22 法案，公司正在撤离",
-      "summary": "据加拿大公民自由协会称，该法案允许政府对任何数字服务下达命令，包括您的消息应用、智能家居设备、笔记本电脑或……",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-12-16T23:44:46.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "工程效率",
-        "Hacker News",
-        "讨论"
-      ],
-      "score": 115,
-      "sourceType": "api"
-    },
-    {
-      "id": "1af78839378a33de",
-      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
-      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。查看全文",
-      "url": "https://sspai.com/post/120876",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-17T00:40:09.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 113,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "少数派编辑部"
-    },
-    {
-      "id": "3f12df038f937dae",
-      "title": "已失业的程序员现在或者打算转行做什么？ 求分享一下",
-      "summary": "最近一直在看餐饮勇哥的视频，我感觉虽然大多数都是亏钱，但是越让我觉得好像如果把亏钱的点都注意到：位置选好，做刚需，低投资，不加盟，做直播引流。还是能赚到钱。AI 冲击下，白领是没得干了，转行做底层本的刚需感觉如何，为人服务的还是能干的",
-      "url": "https://www.v2ex.com/t/1265344#reply10",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-17T01:31:46.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 113,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "FawkesV"
-    },
-    {
-      "id": "275247d7cad85d6d",
-      "title": "支付宝小程序礼品卡和 Pockyt Shop 全部缺货了，原因是 Apple 风控，现在还有什么正规渠道可以购买吗",
-      "summary": "",
-      "url": "https://www.v2ex.com/t/1265340#reply10",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-17T01:17:32.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 109,
-      "sourceType": "rss",
-      "cover": "https://i.imgur.com/SZMaJ04.jpeg",
-      "author": "coderMonkey"
-    },
-    {
-      "id": "fcaa9330d275451c",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "titleZh": "从 v4.20 开始，每个内核上的 Linux 权限提升",
-      "summary": "Hacker News 热帖，当前积分 91，评论 20。",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-12-17T00:04:32.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "工程效率",
-        "Hacker News",
-        "讨论"
-      ],
-      "score": 110,
-      "sourceType": "api"
+      "author": "retaniko"
     }
   ],
   "featuredTools": [
     {
-      "id": "1af78839378a33de",
-      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
-      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。查看全文",
-      "url": "https://sspai.com/post/120876",
+      "id": "aa737f4628e6e3e9",
+      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文",
+      "url": "https://sspai.com/post/99910",
       "source": "少数派",
       "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-17T00:40:09.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 113,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "少数派编辑部"
-    },
-    {
-      "id": "b00302783a47a619",
-      "title": "有关后量子加密，你值得了解的这些事",
-      "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近 AI 在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自 《单篇文章》，订阅后可阅读全文。",
-      "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-16T07:23:01.000Z",
+      "publishedAt": "2026-12-17T09:18:05.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
@@ -202,16 +185,16 @@
       "score": 89,
       "sourceType": "rss",
       "cover": "",
-      "author": "广陵止息"
+      "author": "Tp"
     },
     {
-      "id": "423e7e32a894801a",
-      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
-      "summary": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文",
-      "url": "https://sspai.com/post/94969",
+      "id": "5f8ac44cff1bdaff",
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文",
+      "url": "https://sspai.com/post/120090",
       "source": "少数派",
       "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-16T06:47:30.000Z",
+      "publishedAt": "2026-12-17T06:16:18.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
@@ -220,62 +203,81 @@
       "score": 84,
       "sourceType": "rss",
       "cover": "",
-      "author": "谷丰"
+      "author": "老木曾雪菜"
     },
     {
-      "id": "5344606287313d63",
-      "title": "Opendive",
-      "titleZh": "Opendive",
-      "summary": "适用于 Windows 和 macOS 的开源 Skydive 替代方案",
-      "url": "https://www.producthunt.com/products/opendive-2",
+      "id": "595a3a85848628f0",
+      "title": "Gemini Live 1 & Gemini Live Duplex 1",
+      "titleZh": "Gemini Live 1 和 Gemini Live Duplex 1",
+      "summary": "能够同时“看”“听”“说”的实时人工智能",
+      "url": "https://www.producthunt.com/products/google",
       "source": "Product Hunt",
       "sourceUrl": "https://www.producthunt.com/",
-      "publishedAt": "2026-12-16T04:42:39.000Z",
+      "publishedAt": "2026-12-17T07:15:33.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
         "新产品"
       ],
-      "score": 79,
+      "score": 83,
       "sourceType": "rss",
       "cover": "",
-      "author": "Sourabh"
+      "author": "Shivam Kushwaha"
     },
     {
-      "id": "b8db8a2de2c4742f",
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文",
-      "url": "https://sspai.com/post/118379",
+      "id": "9acb46605ccc9e9b",
+      "title": "趁着年底，我们把几款复古周边做成了盲盒",
+      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代 Macintosh 做成了充电器，把 BB 机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的 C ... 查看全文",
+      "url": "https://sspai.com/post/120850",
       "source": "少数派",
       "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-16T03:08:23.000Z",
+      "publishedAt": "2026-12-17T04:24:13.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
         "效率"
       ],
-      "score": 79,
+      "score": 83,
       "sourceType": "rss",
       "cover": "",
-      "author": "CG艺术实验室"
+      "author": "什么陈"
     },
     {
-      "id": "0cdc63d406c88e8d",
-      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-      "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。查看全文",
-      "url": "https://sspai.com/post/120800",
+      "id": "c640f1ebca3dc16e",
+      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+      "summary": "Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "url": "https://sspai.com/post/120537",
       "source": "少数派",
       "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-16T01:30:35.000Z",
+      "publishedAt": "2026-12-17T03:30:39.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
         "效率"
       ],
-      "score": 76,
+      "score": 81,
       "sourceType": "rss",
       "cover": "",
-      "author": "少数派编辑部"
+      "author": "Morrris"
+    },
+    {
+      "id": "fb0b7eb8f80848b8",
+      "title": "Metergraph Fine Tuned Models",
+      "titleZh": "Metergraph 精细调校模型",
+      "summary": "根据您的生产跟踪数据微调开放权重模型",
+      "url": "https://www.producthunt.com/products/metergraph",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/",
+      "publishedAt": "2026-12-17T01:31:27.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "新产品"
+      ],
+      "score": 74,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "Samuel Bretz"
     }
   ],
   "sections": [
@@ -285,10 +287,47 @@
       "description": "更偏实现细节、浏览器能力和工程落地",
       "items": [
         {
+          "id": "b3d7f5b956666054",
+          "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+          "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+          "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+          "source": "阮一峰的网络日志",
+          "sourceUrl": "https://www.ruanyifeng.com/blog/",
+          "publishedAt": "2026-12-18T00:12:18.000Z",
+          "category": "frontend",
+          "tags": [
+            "前端技术",
+            "技术周刊"
+          ],
+          "score": 120,
+          "sourceType": "rss",
+          "cover": "https://cdn.beekka.com/blogimg/asset/202612/bg2026121719.webp",
+          "author": "阮一峰"
+        },
+        {
+          "id": "5fc1afe5bdaee7b4",
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "titleZh": "Vibe Coding 的无障碍债务",
+          "summary": "随着“氛围式编码”加快开发速度，无障碍性债务可能会迅速累积。了解为什么 AI 工具会重现无障碍设计模式，自动化测试能做什么以及……",
+          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "source": "Smashing Magazine",
+          "sourceUrl": "https://www.smashingmagazine.com/",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
+          "category": "frontend",
+          "tags": [
+            "前端技术",
+            "设计/UI"
+          ],
+          "score": 94,
+          "sourceType": "rss",
+          "cover": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+          "author": "hello@smashingmagazine.com (Eleanor Hecks)"
+        },
+        {
           "id": "65ff19e3dc0a569a",
           "title": "Remixable Scrollytelling With Animation Timelines",
           "titleZh": "可混编的滚动式叙事，带动画时间轴",
-          "summary": "一个由您自己选择的故事，可以像您希望的那样个性化——或技术化。可混编的滚动式叙事，带有动画时间线，最初以手写形式创作并使用 lo……发布。",
+          "summary": "一个由您自己选择的故事，可以像您希望的那样个性化——或技术化。可混编的滚动式叙事，带有动画时间轴，最初以手写形式创作并使用 lo……发布。",
           "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
           "source": "CSS-Tricks",
           "sourceUrl": "https://css-tricks.com/",
@@ -298,7 +337,7 @@
             "前端技术",
             "CSS"
           ],
-          "score": 107,
+          "score": 68,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -307,7 +346,7 @@
           "id": "86c3982715e9e084",
           "title": "frame-sizing",
           "titleZh": "帧大小调整",
-          "summary": "frame-sizing CSS 属性使框架大小的水平或垂直尺寸最初由人工编写，并满怀热爱地发布在 CSS-Tricks 上。您真的应该……",
+          "summary": "frame-sizing CSS 属性使框架的水平或垂直尺寸……最初由人工编写，并满怀热爱地发布在 CSS-Tricks 上。您真的应该……",
           "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
           "source": "CSS-Tricks",
           "sourceUrl": "https://css-tricks.com/",
@@ -317,7 +356,7 @@
             "前端技术",
             "CSS"
           ],
-          "score": 68,
+          "score": 67,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -345,7 +384,7 @@
           "id": "647f8cdd4c83107d",
           "title": "Debugging Mobile Applications On Real Devices",
           "titleZh": "在真实设备上调试移动应用程序",
-          "summary": "移动应用的表现可能会因设备、操作系统版本或网络状况而异。以下是最常见的移动应用调试挑战，以及……",
+          "summary": "移动应用的表现可能会因设备、操作系统版本或网络状况而异。以下是最常见的移动应用调试难题，以及……",
           "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
           "source": "Smashing Magazine",
           "sourceUrl": "https://www.smashingmagazine.com/",
@@ -359,44 +398,6 @@
           "sourceType": "rss",
           "cover": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
           "author": "hello@smashingmagazine.com (Vaishali Vatsayan)"
-        },
-        {
-          "id": "ab93da4f9116c92d",
-          "title": "Clarifying random() Cache",
-          "titleZh": "正在清理 random() 缓存",
-          "summary": "“缓存”是一个有多种含义的开发术语，我们必须换个角度来理解它在 CSS 中随机返回值语境下的含义，而不是说……",
-          "url": "https://css-tricks.com/css-random-cache/",
-          "source": "CSS-Tricks",
-          "sourceUrl": "https://css-tricks.com/",
-          "publishedAt": "2026-12-14T14:48:55.000Z",
-          "category": "frontend",
-          "tags": [
-            "前端技术",
-            "CSS"
-          ],
-          "score": 67,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "b8f14b70fe90669d",
-          "title": "New to the web platform in November",
-          "titleZh": "11月新上线网络平台",
-          "summary": "探索 2026年11月在稳定版和测试版网页浏览器中上线的一些有趣功能。",
-          "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
-          "source": "Web.dev",
-          "sourceUrl": "https://web.dev/",
-          "publishedAt": "2026-12-14T08:00:00.000Z",
-          "category": "frontend",
-          "tags": [
-            "前端技术",
-            "Web Platform"
-          ],
-          "score": 70,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
         }
       ]
     },
@@ -406,33 +407,90 @@
       "description": "围绕模型能力、工作流和开发效率工具的快讯",
       "items": [
         {
-          "id": "73267e329c4b75fe",
-          "title": "Hugging Face Memo Series",
-          "titleZh": "拥抱脸便签系列",
+          "id": "fa11308b150687c1",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "titleZh": "微调 NVIDIA Nemotron 3.5 Decision，用于代理中的模型移交",
           "summary": "",
-          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
           "source": "Hugging Face Blog",
           "sourceUrl": "https://huggingface.co/blog",
-          "publishedAt": "2026-12-16T12:20:44.000Z",
+          "publishedAt": "2026-12-17T22:51:03.000Z",
           "category": "ai",
           "tags": [
             "AI",
             "开源模型"
           ],
-          "score": 95,
+          "score": 112,
           "sourceType": "rss",
           "cover": "",
           "author": ""
         },
         {
-          "id": "d329a5a8f10baf66",
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "titleZh": "德国电信如何将对话转化为联系",
-          "summary": "了解德国电信如何使用 OpenAI 模型和 Codex 将实时 AI 翻译应用于电话通话，从而打破语言障碍并加速创新。",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "id": "1a2e3e93582c3267",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "titleZh": "为 Molmo 3 的 vLLM 添加分割和无文本指向",
+          "summary": "",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "Hugging Face Blog",
+          "sourceUrl": "https://huggingface.co/blog",
+          "publishedAt": "2026-12-17T19:24:18.000Z",
+          "category": "ai",
+          "tags": [
+            "AI",
+            "开源模型"
+          ],
+          "score": 106,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "db068c080b6a8112",
+          "title": "Global post-election report",
+          "titleZh": "全球选举后报告",
+          "summary": "OpenAI 回顾了 ChatGPT 在 2026年如何帮助选民找到可靠信息。该报告介绍了为遏制人工智能滥用和保护选举系统所做的努力。",
+          "url": "https://openai.com/index/global-post-election-report",
           "source": "OpenAI News",
           "sourceUrl": "https://openai.com/news/",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "publishedAt": "2026-12-17T17:00:00.000Z",
+          "category": "ai",
+          "tags": [
+            "AI",
+            "模型产品"
+          ],
+          "score": 112,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "9a6864cb6aa09776",
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "titleZh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
+          "summary": "",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "source": "Hugging Face Blog",
+          "sourceUrl": "https://huggingface.co/blog",
+          "publishedAt": "2026-12-17T17:52:43.000Z",
+          "category": "ai",
+          "tags": [
+            "AI",
+            "开源模型"
+          ],
+          "score": 104,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "54eddd02434cb0a8",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "titleZh": "PerfectTed 正在让每个人都能从人工智能中受益",
+          "summary": "了解 PerfectTed 如何使用 ChatGPT、Codex 和 OpenAI API 来激发创意、实现工作流程自动化，并赋能其团队将抹茶品牌扩展至全球。",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "source": "OpenAI News",
+          "sourceUrl": "https://openai.com/news/",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
           "category": "ai",
           "tags": [
             "AI",
@@ -444,77 +502,20 @@
           "author": ""
         },
         {
-          "id": "150b0129b3345aad",
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "titleZh": "Brex 如何测试 Daybreak 以加快安全审查速度",
-          "summary": "Brex 正在测试 Daybreak 在应用安全方面的表现。其信任负责人分享了工程师在早期审核中对警报优先级排序的认识。",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-          "source": "OpenAI News",
-          "sourceUrl": "https://openai.com/news/",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
-          "category": "ai",
-          "tags": [
-            "AI",
-            "模型产品"
-          ],
-          "score": 84,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "b4e18762391806d6",
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "titleZh": "分词器 v1.0.0：更快。更准确。无处不在。",
+          "id": "89b68e201c4cfe16",
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "titleZh": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
           "summary": "",
-          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
           "source": "Hugging Face Blog",
           "sourceUrl": "https://huggingface.co/blog",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
           "category": "ai",
           "tags": [
             "AI",
             "开源模型"
           ],
           "score": 75,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "3f8e00a824093d76",
-          "title": "Dynamic Weird Machine Programming",
-          "titleZh": "动态怪异机器编程",
-          "summary": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程来评估 NGINX HTTP/2 漏洞。一些漏洞可能比之前想象的更容易被可靠地利用……",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "OpenAI News",
-          "sourceUrl": "https://openai.com/news/",
-          "publishedAt": "2026-12-15T18:00:00.000Z",
-          "category": "ai",
-          "tags": [
-            "AI",
-            "模型产品"
-          ],
-          "score": 75,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "52d78a89ebd3fade",
-          "title": "The judgement bubble",
-          "titleZh": "判断气泡",
-          "summary": "Hemanth Asirvatham 和 Elliott Mokski 探讨了即使有了超智能人工智能，采纳建议的成本为何仍留有人类判断的余地。",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI News",
-          "sourceUrl": "https://openai.com/news/",
-          "publishedAt": "2026-12-15T18:00:00.000Z",
-          "category": "ai",
-          "tags": [
-            "AI",
-            "模型产品"
-          ],
-          "score": 74,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -527,14 +528,14 @@
       "description": "关注产品策略、创作者经济和工具商业化",
       "items": [
         {
-          "id": "cfe9c822c32a6a27",
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "titleZh": "Meta 的 Muse 现在可以制作图像和视频，所以要做好迎接假期 AI 垃圾的准备",
-          "summary": "Meta 的 Muse 智能体用户现在可以生成图像和视频，并在社交媒体巨头的各种应用程序中分享。",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "id": "8f4b90209fbd3bc1",
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "titleZh": "Thinking Machines 在首次展示约七个月后，推出了其实时 AI 模型的限量预览版",
+          "summary": "经过坎坷的一年，Murati 的 Thinking Machines 取得了一小步但实实在在的胜利——该公司所说的实时人工智能模型即将问世。",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-17T01:09:22.000Z",
+          "publishedAt": "2026-12-18T01:32:25.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
@@ -546,33 +547,14 @@
           "author": ""
         },
         {
-          "id": "978f681e06f8312d",
-          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-          "titleZh": "苹果的 Vision Pro 在自家零售员工看来“感觉像是一款死掉的产品”",
-          "summary": "在苹果的 269 家门店中，只有 3 家还在费心备货 Vision Pro。",
-          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+          "id": "f7af28592e5ec422",
+          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "titleZh": "印度的深度科技雄心与风险投资机构的风险偏好相冲突",
+          "summary": "Copperhead 在筹资方面遭遇困难，与此同时，2026年获得首笔投资的印度深度科技初创企业数量下降了 53%。",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-17T01:25:21.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 104,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "38cff909848d7137",
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "titleZh": "前人工智能研究人员指控 OpenAI 和 Anthropic 为了保持竞争力而降低安全标准",
-          "summary": "OpenAI 和 Anthropic 的前研究人员的宣誓证词引发了人们的疑问：商业压力、员工的经济激励和激烈的竞争……",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-17T00:21:58.000Z",
+          "publishedAt": "2026-12-18T01:02:00.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
@@ -584,39 +566,58 @@
           "author": ""
         },
         {
-          "id": "732cf4d351c19a79",
-          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-          "titleZh": "特斯拉启动监管推进工作，以期在加州推出 Robotaxi 服务",
-          "summary": "特斯拉已申请无人驾驶测试许可证，这是在该州推出商业自动驾驶出租车服务的漫长监管流程中的第二步。",
-          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+          "id": "f909d409fbc4ae4e",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "titleZh": "诉讼称，Grok 向一位将积蓄输光的男子提供了自杀建议",
+          "summary": "据称，聊天机器人怂恿一位 27 岁的两个孩子的父亲每天赌博，然后让他轻松绕过自杀防护措施，这是一种错误的……",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-16T22:30:49.000Z",
+          "publishedAt": "2026-12-17T22:16:36.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
             "科技公司"
           ],
-          "score": 102,
+          "score": 103,
           "sourceType": "rss",
           "cover": "",
           "author": ""
         },
         {
-          "id": "59deb3244f8c02f2",
-          "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
-          "titleZh": "金融科技风投公司 Ribbit Capital 计划通过三只新基金筹集 15亿美元",
-          "summary": "Ribbit Capital 有三个新的投资工具，每个工具的募资目标均为 5亿美元。",
-          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "id": "fdc716fae888798c",
+          "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+          "titleZh": "特斯拉 Cybercab 在德克萨斯州发生碰撞事故，正值 Robotaxi 扩张之际",
+          "summary": "这起单车事故发生在最近扩建的服务区内，未造成人员受伤。",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-16T22:40:04.000Z",
+          "publishedAt": "2026-12-17T22:55:45.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
             "科技公司"
           ],
           "score": 101,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "75c05ed9eda5e73d",
+          "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+          "titleZh": "大众汽车的分拆公司 Scout Motors 将为美国市场打造一款奥迪越野车",
+          "summary": "周四的公告标志着 Scout Motors 作为代工制造商的新角色。",
+          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-12-17T21:03:48.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 98,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -634,7 +635,7 @@
           "tags": [
             "产品/商业"
           ],
-          "score": 56,
+          "score": 47,
           "sourceType": "rss",
           "cover": "https://substackcdn.com/image/fetch/$s_!cGA0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56b78806-7f1c-4400-bd18-2d3b6240750a_976x640.png",
           "author": ""
@@ -647,10 +648,48 @@
       "description": "设计系统、变量、组件协同和视觉趋势",
       "items": [
         {
+          "id": "af0c7b125eb08060",
+          "title": "The “jigglenomics” of GTA VI",
+          "titleZh": "《GTA VI》的“抖动经济学”",
+          "summary": "苏格兰在盆栽、数字形式方面的独特能力 继续在 UX Collective 上阅读 »",
+          "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "sourceUrl": "https://uxdesign.cc/",
+          "publishedAt": "2026-12-17T22:06:21.000Z",
+          "category": "design",
+          "tags": [
+            "设计/UI",
+            "交互设计"
+          ],
+          "score": 110,
+          "sourceType": "rss",
+          "cover": "https://cdn-images-1.medium.com/max/1400/0*l9kcPmTS6ck2WVTf",
+          "author": ""
+        },
+        {
+          "id": "e25c93e175bedac2",
+          "title": "The safe AI choice means paying a premium to fall behind",
+          "titleZh": "选择安全的人工智能意味着要付出落后的代价",
+          "summary": "",
+          "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "sourceUrl": "https://uxdesign.cc/",
+          "publishedAt": "2026-12-17T22:02:57.000Z",
+          "category": "design",
+          "tags": [
+            "设计/UI",
+            "交互设计"
+          ],
+          "score": 106,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
           "id": "130a9f2a19304cdb",
           "title": "AI made our prototypes look finished before anyone decided anything",
           "titleZh": "在任何人做出决定之前，人工智能就让我们的原型看起来已经完成了",
-          "summary": "为什么我停止了一项看似我们的规则会获胜的测试，以及我们正在尝试什么来替代一个更好的模型。在 UX Collective 上继续阅读 »",
+          "summary": "为什么我停止了一项似乎符合我们规则的测试，以及我们正在尝试什么来替代一个更好的模型。在 UX Collective 上继续阅读 »",
           "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
           "source": "UX Collective",
           "sourceUrl": "https://uxdesign.cc/",
@@ -660,7 +699,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 112,
+          "score": 73,
           "sourceType": "rss",
           "cover": "https://cdn-images-1.medium.com/max/1067/1*n1-fPF743Qcr67mD0T0CmA.gif",
           "author": ""
@@ -679,7 +718,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 107,
+          "score": 69,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -687,7 +726,7 @@
         {
           "id": "d3b9c3a6c27aab0e",
           "title": "AI isn’t to blame. The people who own it are.",
-          "titleZh": "不应怪罪人工智能。而是拥有它的人。",
+          "titleZh": "不应将责任归咎于人工智能。而是拥有它的人。",
           "summary": "",
           "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
           "source": "UX Collective",
@@ -698,7 +737,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 83,
+          "score": 55,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -706,7 +745,7 @@
         {
           "id": "f46b5060f58e8400",
           "title": "How a 40-year-old design solution can help a new AI problem",
-          "titleZh": "一个有 40年历史的设计解决方案如何帮助解决新的 AI 问题",
+          "titleZh": "一种已有 40年历史的设计解决方案如何帮助解决新的 AI 问题",
           "summary": "继续在 UX Collective 上阅读 »",
           "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
           "source": "UX Collective",
@@ -717,47 +756,9 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 71,
+          "score": 56,
           "sourceType": "rss",
           "cover": "https://cdn-images-1.medium.com/max/1400/1*_wiXo1jTZd_D3YcJ_iFBvQ.png",
-          "author": ""
-        },
-        {
-          "id": "4bd3c4d65b9f196b",
-          "title": "Human-in-the-loop AI needs more than an “Approve” button",
-          "titleZh": "人机协作型人工智能需要的不只是一个“批准”按钮",
-          "summary": "",
-          "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "sourceUrl": "https://uxdesign.cc/",
-          "publishedAt": "2026-12-15T23:04:51.000Z",
-          "category": "design",
-          "tags": [
-            "设计/UI",
-            "交互设计"
-          ],
-          "score": 69,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "c2a28008f6e8d958",
-          "title": "GTA 6 and what AI doesn’t design",
-          "titleZh": "《GTA 6》和人工智能无法设计的东西",
-          "summary": "",
-          "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "sourceUrl": "https://uxdesign.cc/",
-          "publishedAt": "2026-12-15T23:04:40.000Z",
-          "category": "design",
-          "tags": [
-            "设计/UI",
-            "交互设计"
-          ],
-          "score": 69,
-          "sourceType": "rss",
-          "cover": "",
           "author": ""
         }
       ]
@@ -768,13 +769,32 @@
       "description": "适合快速知道今天大家在讨论什么，不负责替你下结论",
       "items": [
         {
-          "id": "cd1ca46bae92000f",
-          "title": "美区官方买礼品卡的收据/发票，能写公司抬头吗？",
-          "summary": "公司每个月1000 的 AI 报销额度，但是需要带公司带头的收据/发票。我一直都是在 PockytShop 买的，现在 PockytShop 不卖礼品卡了，准备去苹果官网买，但是不确定能不能报销。",
-          "url": "https://www.v2ex.com/t/1265355#reply0",
+          "id": "c029d09cb81fe6fa",
+          "title": "Claude：Your account is on hold",
+          "titleZh": "Claude：您的账号已暂停使用",
+          "summary": "12-17 晚 10:50，打开 Claude 客户端发现提示账号被停用，登录网页也是这个错误 一直是 App Store 来订阅的 然后翻邮件，先是看到一封 apple 的帳單問題邮件(12月17日周四 20:32)：你的付款方式發生問題，可能會導致你無法續訂此訂閱項目。為確保能繼續享有你的服務，請更新你的付款資訊。应该是…",
+          "url": "https://www.v2ex.com/t/1265591#reply14",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-17T02:00:50.000Z",
+          "publishedAt": "2026-12-18T00:52:23.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "开发者社区"
+          ],
+          "score": 114,
+          "sourceType": "rss",
+          "cover": "",
+          "author": "elderhan"
+        },
+        {
+          "id": "e40584b5af37a1a8",
+          "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
+          "summary": "早上我让 codex 看一下 ds 写的代码，review 一下，结果一下就干了 5小时的 30%额度。太恐怖了。出现的问题修复一下，结果直接 5小时见底。我还是用的 6.3 的最低档。",
+          "url": "https://www.v2ex.com/t/1265604#reply9",
+          "source": "V2EX 技术",
+          "sourceUrl": "https://www.v2ex.com/?tab=tech",
+          "publishedAt": "2026-12-18T01:41:37.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -783,52 +803,16 @@
           "score": 113,
           "sourceType": "rss",
           "cover": "",
-          "author": "ldlood"
+          "author": "qxmqh"
         },
         {
-          "id": "3f12df038f937dae",
-          "title": "已失业的程序员现在或者打算转行做什么？ 求分享一下",
-          "summary": "最近一直在看餐饮勇哥的视频，我感觉虽然大多数都是亏钱，但是越让我觉得好像如果把亏钱的点都注意到：位置选好，做刚需，低投资，不加盟，做直播引流。还是能赚到钱。AI 冲击下，白领是没得干了，转行做底层本的刚需感觉如何，为人服务的还是能干的",
-          "url": "https://www.v2ex.com/t/1265344#reply10",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-17T01:31:46.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 113,
-          "sourceType": "rss",
-          "cover": "",
-          "author": "FawkesV"
-        },
-        {
-          "id": "8ddeca1ee0d61b0f",
-          "title": "AI 提高了工作效率，但没有产出更多的东西，是否证明大多数程序员的工作就是毫无价值的？",
-          "summary": "回顾了我工作 8年以来所做的内容，最终实际上线并有真人使用的代码可能不到百分之一",
-          "url": "https://www.v2ex.com/t/1265359#reply0",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-17T02:04:12.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 111,
-          "sourceType": "rss",
-          "cover": "",
-          "author": "duanxianze"
-        },
-        {
-          "id": "275247d7cad85d6d",
-          "title": "支付宝小程序礼品卡和 Pockyt Shop 全部缺货了，原因是 Apple 风控，现在还有什么正规渠道可以购买吗",
+          "id": "0a0dae5cece034d5",
+          "title": "一觉醒来，全公司的账号全部被封.....",
           "summary": "",
-          "url": "https://www.v2ex.com/t/1265340#reply10",
+          "url": "https://www.v2ex.com/t/1265609#reply6",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-17T01:17:32.000Z",
+          "publishedAt": "2026-12-18T01:50:37.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -836,18 +820,37 @@
           ],
           "score": 109,
           "sourceType": "rss",
-          "cover": "https://i.imgur.com/SZMaJ04.jpeg",
-          "author": "coderMonkey"
+          "cover": "https://i.imgur.com/t0c82kB.png",
+          "author": "leegradyllljjjj"
         },
         {
-          "id": "2e7572b142e68b1a",
-          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "titleZh": "告诉 HN：加拿大刚刚通过了破坏隐私的 C-22 法案，公司正在撤离",
-          "summary": "据加拿大公民自由协会称，该法案允许政府对任何数字服务下达命令，包括您的消息应用、智能家居设备、笔记本电脑或……",
-          "url": "https://news.ycombinator.com/item?id=50927980",
+          "id": "498b800df825cdf9",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "titleZh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot 日的其他问题",
+          "summary": "获取 GitHub Copilot Day 上您最关心问题的答案，包括 Copilot Fusion 如何选择模型、如何微调代码评审、如何构建自动化以及如何控制 AI 成本……",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "source": "GitHub Blog",
+          "sourceUrl": "https://github.blog/",
+          "publishedAt": "2026-12-17T23:34:10.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "开发平台"
+          ],
+          "score": 112,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "434295a5ea1ebc54",
+          "title": "Mathocalypse Tracker",
+          "titleZh": "数学启示录追踪器",
+          "summary": "Hacker News 热帖，当前积分 51，评论 29。",
+          "url": "https://defensesindepth.bio/mathocalypse-tracker/",
           "source": "Hacker News",
           "sourceUrl": "https://news.ycombinator.com/",
-          "publishedAt": "2026-12-16T23:44:46.000Z",
+          "publishedAt": "2026-12-18T00:33:39.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -855,18 +858,18 @@
             "Hacker News",
             "讨论"
           ],
-          "score": 115,
+          "score": 111,
           "sourceType": "api"
         },
         {
-          "id": "fcaa9330d275451c",
-          "title": "Linux privilege escalation on every kernel from v4.20",
-          "titleZh": "从 v4.20 开始，每个内核上的 Linux 权限提升",
-          "summary": "Hacker News 热帖，当前积分 91，评论 20。",
-          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "id": "717b455d4c9670f6",
+          "title": "Π1: Expanding the Horizon of Physical Autonomy",
+          "titleZh": "Π1：拓宽身体自主的视野",
+          "summary": "Hacker News 热帖，当前积分 28，评论 4。",
+          "url": "https://www.pi.website/blog/pi1",
           "source": "Hacker News",
           "sourceUrl": "https://news.ycombinator.com/",
-          "publishedAt": "2026-12-17T00:04:32.000Z",
+          "publishedAt": "2026-12-18T00:32:18.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -874,7 +877,7 @@
             "Hacker News",
             "讨论"
           ],
-          "score": 110,
+          "score": 111,
           "sourceType": "api"
         }
       ]
@@ -925,7 +928,7 @@
       "count": 6
     },
     {
-      "tag": "效率",
+      "tag": "开源模型",
       "count": 6
     },
     {
@@ -933,24 +936,24 @@
       "count": 6
     },
     {
-      "tag": "开源模型",
-      "count": 6
-    },
-    {
       "tag": "模型产品",
       "count": 6
-    },
-    {
-      "tag": "科技公司",
-      "count": 5
     },
     {
       "tag": "开发平台",
       "count": 5
     },
     {
+      "tag": "科技公司",
+      "count": 5
+    },
+    {
+      "tag": "效率",
+      "count": 5
+    },
+    {
       "tag": "新产品",
-      "count": 4
+      "count": 5
     },
     {
       "tag": "技术周刊",
