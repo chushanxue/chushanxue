@@ -1,124 +1,50 @@
 {
-  "generatedAt": "2026-12-26T02:07:17.479Z",
+  "generatedAt": "2026-12-27T02:08:02.227Z",
   "headline": {
-    "id": "f49ada73685b0ec5",
-    "title": "给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时",
-    "summary": "前两天刚在 V 站发了业余手搓的小站，昨晚圣诞夜（18:37 - 21:30）就喜提一位大佬长达 3小时的实战安全教学：先是几十个美、德、加轮换代理 IP 扫了一轮后台目录，接着轮流撞订单查询和管理后台登录（还好 Cloudflare 挡了一波）；后面大佬换了正常浏览器标识，连过了我自绘的 8 次图形验证码，换着 5 个 IP…",
-    "url": "https://www.v2ex.com/t/1267738#reply1",
+    "id": "5facb0e27b7807fd",
+    "title": "codex: 无法显示此回复 我们会格外谨慎地处理某些网络安全请求。开展经授权的安全工作时，可使用可信访问",
+    "summary": "什么原因？每次出现只有新开对话，没有办法继续了",
+    "url": "https://www.v2ex.com/t/1267891#reply3",
     "source": "V2EX 技术",
     "sourceUrl": "https://www.v2ex.com/?tab=tech",
-    "publishedAt": "2026-12-26T01:56:23.000Z",
+    "publishedAt": "2026-12-27T00:46:21.000Z",
     "category": "industry",
     "tags": [
       "行业热点",
       "开发者社区"
     ],
-    "score": 116,
+    "score": 109,
     "sourceType": "rss",
-    "cover": "https://i.imgur.com/EeaHMZS.png",
-    "author": "PanChan"
+    "cover": "https://i.imgur.com/B8OlOID.jpeg",
+    "author": "jiuzhougege"
   },
   "latest": [
     {
-      "id": "f49ada73685b0ec5",
-      "title": "给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时",
-      "summary": "前两天刚在 V 站发了业余手搓的小站，昨晚圣诞夜（18:37 - 21:30）就喜提一位大佬长达 3小时的实战安全教学：先是几十个美、德、加轮换代理 IP 扫了一轮后台目录，接着轮流撞订单查询和管理后台登录（还好 Cloudflare 挡了一波）；后面大佬换了正常浏览器标识，连过了我自绘的 8 次图形验证码，换着 5 个 IP…",
-      "url": "https://www.v2ex.com/t/1267738#reply1",
+      "id": "5facb0e27b7807fd",
+      "title": "codex: 无法显示此回复 我们会格外谨慎地处理某些网络安全请求。开展经授权的安全工作时，可使用可信访问",
+      "summary": "什么原因？每次出现只有新开对话，没有办法继续了",
+      "url": "https://www.v2ex.com/t/1267891#reply3",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-26T01:56:23.000Z",
+      "publishedAt": "2026-12-27T00:46:21.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
         "开发者社区"
       ],
-      "score": 116,
+      "score": 109,
       "sourceType": "rss",
-      "cover": "https://i.imgur.com/EeaHMZS.png",
-      "author": "PanChan"
+      "cover": "https://i.imgur.com/B8OlOID.jpeg",
+      "author": "jiuzhougege"
     },
     {
-      "id": "ed5f371110d10737",
-      "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
-      "summary": "打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。让 codex 分析了下 zed 内存占用情况也是正常占用，那么为啥不就用 VSCode 呢🤣",
-      "url": "https://www.v2ex.com/t/1267730#reply6",
+      "id": "a4b7d2d423f2e1e9",
+      "title": "Tibo，gpt 明天还能再来一次重置吗",
+      "summary": "昨天用的很爽，今天放不开手脚啊",
+      "url": "https://www.v2ex.com/t/1267889#reply6",
       "source": "V2EX 技术",
       "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-26T01:10:08.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 114,
-      "sourceType": "rss",
-      "cover": "https://i.imgur.com/q30wbs6.png",
-      "author": "TirionHo"
-    },
-    {
-      "id": "ab8d248813839fbd",
-      "title": "为什么? chatgpt dot 居然不吃 token",
-      "summary": "用了几天 gpt，某天当天的额度用完了，但是 dot 还能干活，让他给 vx 发个消息，居然不用 token 完成了，又试了几下真是这样的。同样试了 dhs 的 computer-use 就不行，不懂什么原理，难道是在 pc 本机上跑了小模型?",
-      "url": "https://www.v2ex.com/t/1267735#reply1",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-26T01:41:30.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "开发者社区"
-      ],
-      "score": 114,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "cirenbucunzai"
-    },
-    {
-      "id": "5157d22bee997771",
-      "title": "Bash is the only tool a coding agent needs",
-      "titleZh": "Bash 是编码代理所需的唯一工具",
-      "summary": "Hacker News 热帖，当前积分 52，评论 37。",
-      "url": "https://ytimesy.com/blog/bash-only",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-12-26T00:25:10.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "工程效率",
-        "Hacker News",
-        "讨论"
-      ],
-      "score": 111,
-      "sourceType": "api"
-    },
-    {
-      "id": "e48a4f532117a69e",
-      "title": "Dolphin Progress Release 2612",
-      "titleZh": "Dolphin Progress 版本 2612",
-      "summary": "Hacker News 热帖，当前积分 17，评论 3。",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-12-26T00:37:41.000Z",
-      "category": "industry",
-      "tags": [
-        "行业热点",
-        "工程效率",
-        "Hacker News",
-        "讨论"
-      ],
-      "score": 111,
-      "sourceType": "api"
-    },
-    {
-      "id": "98c7c18b3d358b54",
-      "title": "早上重置了，明天 8 点前还有一次重置，中午午还有一张重置卡过期",
-      "summary": "用不完了，做点啥好呢？",
-      "url": "https://www.v2ex.com/t/1267728#reply5",
-      "source": "V2EX 技术",
-      "sourceUrl": "https://www.v2ex.com/?tab=tech",
-      "publishedAt": "2026-12-26T00:51:39.000Z",
+      "publishedAt": "2026-12-27T00:29:09.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -127,17 +53,17 @@
       "score": 108,
       "sourceType": "rss",
       "cover": "",
-      "author": "jiuzhougege"
+      "author": "lxhcool"
     },
     {
-      "id": "084f3917e24a22a7",
-      "title": "Evil Attractor States in LLMs",
-      "titleZh": "大语言模型中的邪恶吸引子状态",
-      "summary": "Hacker News 热帖，当前积分 58，评论 19。",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "id": "a0cae25c6c31f8de",
+      "title": "The Art of the Holzhausen",
+      "titleZh": "霍尔茨豪森的艺术",
+      "summary": "Hacker News 热帖，当前积分 29，评论 5。",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/",
-      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "publishedAt": "2026-12-26T23:19:56.000Z",
       "category": "industry",
       "tags": [
         "行业热点",
@@ -149,14 +75,52 @@
       "sourceType": "api"
     },
     {
-      "id": "59eb57bcbd80c89b",
-      "title": "A look back at the European unicorns of 2026",
-      "titleZh": "回顾 2026年的欧洲独角兽企业",
-      "summary": "2026年，欧洲诞生了 57 家新独角兽企业——平均每周超过一家。",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "id": "aaaffeebe1bbf99b",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "titleZh": "Qwen3-32B 中是否已经解决了缓冲区溢出检测问题？",
+      "summary": "Hacker News 热帖，当前积分 120，评论 24。",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/",
+      "publishedAt": "2026-12-26T21:18:28.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "工程效率",
+        "Hacker News",
+        "讨论"
+      ],
+      "score": 106,
+      "sourceType": "api"
+    },
+    {
+      "id": "431239aaa1a38330",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "titleZh": "英国盗版电台 – 英国盗版电台档案",
+      "summary": "Hacker News 热帖，当前积分 130，评论 39。",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/",
+      "publishedAt": "2026-12-26T20:44:20.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "工程效率",
+        "Hacker News",
+        "讨论"
+      ],
+      "score": 105,
+      "sourceType": "api"
+    },
+    {
+      "id": "286af2fd4e27f9bc",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "titleZh": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
+      "summary": "据报道，早在今年秋天 63亿美元的黑客攻击事件导致币安暂停提款数日之前，朝鲜黑客就已经入侵了至少……的计算机。",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/",
-      "publishedAt": "2026-12-25T23:45:00.000Z",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
       "category": "product",
       "tags": [
         "产品/商业",
@@ -166,9 +130,102 @@
       "sourceType": "rss",
       "cover": "",
       "author": ""
+    },
+    {
+      "id": "bb1082a680524bf6",
+      "title": "It’s a tough time for influencers",
+      "titleZh": "对于网红来说，这是一个艰难的时期",
+      "summary": "大多数网红的财务前景急剧恶化。",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/",
+      "publishedAt": "2026-12-26T20:56:38.000Z",
+      "category": "product",
+      "tags": [
+        "产品/商业",
+        "科技公司"
+      ],
+      "score": 97,
+      "sourceType": "rss",
+      "cover": "",
+      "author": ""
+    },
+    {
+      "id": "b7e5f799a7512510",
+      "title": "Debian anacron 遭到精心设计的后门攻击，影响 2.3-46 ~ 2.3-53",
+      "summary": "Google 研究人员披露了更多细节 bug report, pull request 是同一人 后门用于本地用户提权到 root 需要特定 sha256 的原始数据触发 d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d 比上一次 xzutils 的后门…",
+      "url": "https://www.v2ex.com/t/1267883#reply2",
+      "source": "V2EX 技术",
+      "sourceUrl": "https://www.v2ex.com/?tab=tech",
+      "publishedAt": "2026-12-26T18:43:25.000Z",
+      "category": "industry",
+      "tags": [
+        "行业热点",
+        "开发者社区"
+      ],
+      "score": 104,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "pingdog"
     }
   ],
   "featuredTools": [
+    {
+      "id": "7227c2be8962d264",
+      "title": "99 元，给新的一年留一点惊喜",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
+      "url": "https://sspai.com/post/121563",
+      "source": "少数派",
+      "sourceUrl": "https://sspai.com/",
+      "publishedAt": "2026-12-26T04:01:08.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "效率"
+      ],
+      "score": 80,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "什么陈"
+    },
+    {
+      "id": "bbadbb41c14a2374",
+      "title": "Google Stitch Skills",
+      "titleZh": "Google Stitch 技能",
+      "summary": "为 AI 编码代理赋予 Google Stitch 的能力",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/",
+      "publishedAt": "2026-12-25T19:48:52.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "新产品"
+      ],
+      "score": 64,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "Shivam👾"
+    },
+    {
+      "id": "80933840f27432be",
+      "title": "Google Flow Agent",
+      "titleZh": "Google Flow 客服代表",
+      "summary": "在一个聊天中制作带语音和音乐的 60秒视频",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/",
+      "publishedAt": "2026-12-25T12:39:59.000Z",
+      "category": "tools",
+      "tags": [
+        "工具/网站",
+        "新产品"
+      ],
+      "score": 55,
+      "sourceType": "rss",
+      "cover": "",
+      "author": "Kshitij Mishra"
+    },
     {
       "id": "0b042833c848942e",
       "title": "本周看什么 | 最近值得一看的 10 部作品",
@@ -182,7 +239,7 @@
         "工具/网站",
         "效率"
       ],
-      "score": 92,
+      "score": 60,
       "sourceType": "rss",
       "cover": "",
       "author": "少数派编辑部"
@@ -200,84 +257,29 @@
         "工具/网站",
         "效率"
       ],
-      "score": 87,
+      "score": 60,
       "sourceType": "rss",
       "cover": "",
       "author": "程天冲"
     },
     {
-      "id": "67261906a49dc914",
-      "title": "Neutrino-2",
-      "titleZh": "中微子-2",
-      "summary": "Frontier 26B 在 4.8GB 下的推理",
-      "url": "https://www.producthunt.com/products/neutrino-2",
+      "id": "90fa3c33aedba3bf",
+      "title": "SolidCraft",
+      "titleZh": "SolidCraft",
+      "summary": "面向您和您的编码代理的开源 3D CAD",
+      "url": "https://www.producthunt.com/products/solidcraft",
       "source": "Product Hunt",
       "sourceUrl": "https://www.producthunt.com/",
-      "publishedAt": "2026-12-25T03:25:06.000Z",
+      "publishedAt": "2026-12-25T04:18:39.000Z",
       "category": "tools",
       "tags": [
         "工具/网站",
         "新产品"
       ],
-      "score": 76,
+      "score": 55,
       "sourceType": "rss",
       "cover": "",
       "author": "Zac Zuo"
-    },
-    {
-      "id": "f4d99521aaa25c73",
-      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文",
-      "url": "https://sspai.com/post/119962",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-25T02:24:53.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 78,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "随便好啦"
-    },
-    {
-      "id": "f27c93e2e05ef712",
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
-      "url": "https://sspai.com/post/121513",
-      "source": "少数派",
-      "sourceUrl": "https://sspai.com/",
-      "publishedAt": "2026-12-25T00:49:03.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "效率"
-      ],
-      "score": 75,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "少数派编辑部"
-    },
-    {
-      "id": "fc0e7792bafd09fc",
-      "title": "Vercel Drives",
-      "titleZh": "Vercel Drives",
-      "summary": "用于无沙盒 AI 代理的持久性文件存储",
-      "url": "https://www.producthunt.com/products/vercel",
-      "source": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/",
-      "publishedAt": "2026-12-24T16:22:47.000Z",
-      "category": "tools",
-      "tags": [
-        "工具/网站",
-        "新产品"
-      ],
-      "score": 59,
-      "sourceType": "rss",
-      "cover": "",
-      "author": "Shivam👾"
     }
   ],
   "sections": [
@@ -301,7 +303,7 @@
             "CSS相关",
             "键盘"
           ],
-          "score": 99,
+          "score": 65,
           "sourceType": "rss",
           "cover": "https://image.zhangxinxu.com/image/blog/202612/2026-12-25_185046.webp",
           "author": ""
@@ -319,7 +321,7 @@
             "前端技术",
             "技术周刊"
           ],
-          "score": 82,
+          "score": 66,
           "sourceType": "rss",
           "cover": "https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp",
           "author": "阮一峰"
@@ -328,7 +330,7 @@
           "id": "270361c82c0277a8",
           "title": "What’s !important Newsletter #24",
           "titleZh": "What’s !important 时事通讯 #24",
-          "summary": "这就是本年度的最后一期！老实说，我对一年中这个时候的 CSS 内容之多感到惊讶。和上一期一样，这一期绝对……",
+          "summary": "就是它——本年度的最后一期！老实说，我对一年中这个时候的 CSS 内容之多感到惊讶。和上一期一样，本期也是绝对……",
           "url": "https://css-tricks.com/newsletter/whats-important-24/",
           "source": "CSS-Tricks",
           "sourceUrl": "https://css-tricks.com/",
@@ -347,7 +349,7 @@
           "id": "c805d64a22ac108e",
           "title": "Designing AI Recommendations Users Can Own",
           "titleZh": "设计用户可以拥有的 AI 推荐",
-          "summary": "当界面为人们提供做出明智决策并掌控后续步骤所需的信息时，人工智能推荐的效果最佳。本文将介绍……",
+          "summary": "当界面为人们提供做出明智决策并对后续步骤负责所需的信息时，人工智能推荐的效果最佳。本文将介绍……",
           "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
           "source": "Smashing Magazine",
           "sourceUrl": "https://www.smashingmagazine.com/",
@@ -409,7 +411,7 @@
           "id": "1dd85af7df0b89fe",
           "title": "A Sonnet for Another Machine",
           "titleZh": "献给另一台机器的十四行诗",
-          "summary": "OpenAI 研究了由人工智能体组成的团队中出现的意外创造性和社交行为，并探讨了其对对齐和控制的影响。",
+          "summary": "OpenAI 研究了由人工智能体组成的团队中出现的意外创造性和社会行为，并探讨了其对对齐和控制的影响。",
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
           "source": "OpenAI News",
           "sourceUrl": "https://openai.com/news/",
@@ -427,7 +429,7 @@
         {
           "id": "9fb43956ef1cfed5",
           "title": "Animating worlds",
-          "titleZh": "生机勃勃的世界",
+          "titleZh": "让世界动起来",
           "summary": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。",
           "url": "https://openai.com/index/animating-worlds",
           "source": "OpenAI News",
@@ -446,7 +448,7 @@
         {
           "id": "0be9fd8c37863475",
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "titleZh": "搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT 更智能了",
+          "titleZh": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
           "summary": "探索搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT：更强大的金融推理能力、更出色的金融搜索功能、公司筛选工具以及扩展的金融……",
           "url": "https://openai.com/index/chatgpt-financial-services-updates",
           "source": "OpenAI News",
@@ -465,7 +467,7 @@
         {
           "id": "25f1e3faa33d986b",
           "title": "An update on OpenAI’s approach to safety cases",
-          "titleZh": "OpenAI 安全案例处理方法的最新动态",
+          "titleZh": "关于 OpenAI 对安全案例的处理方法的最新消息",
           "summary": "OpenAI 使用安全论证来决定何时开始或暂停训练运行。我们解释了团队如何评估对齐、遏制和监控。",
           "url": "https://openai.com/index/openai-safety-cases-update",
           "source": "OpenAI News",
@@ -527,33 +529,14 @@
       "description": "关注产品策略、创作者经济和工具商业化",
       "items": [
         {
-          "id": "69c394d88ea64569",
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "titleZh": "2026年是人工智能减速成为现实的一年",
-          "summary": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心技术发展速度超过安全保障而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会重塑……",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "id": "286af2fd4e27f9bc",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "titleZh": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
+          "summary": "据报道，早在今年秋天 63亿美元的黑客攻击事件导致币安暂停提款数日之前，朝鲜黑客就已经入侵了至少……的计算机。",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-25T23:25:29.000Z",
-          "category": "product",
-          "tags": [
-            "产品/商业",
-            "科技公司"
-          ],
-          "score": 104,
-          "sourceType": "rss",
-          "cover": "",
-          "author": ""
-        },
-        {
-          "id": "59eb57bcbd80c89b",
-          "title": "A look back at the European unicorns of 2026",
-          "titleZh": "回顾 2026年的欧洲独角兽企业",
-          "summary": "2026年，欧洲诞生了 57 家新独角兽企业——平均每周超过一家。",
-          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-25T23:45:00.000Z",
+          "publishedAt": "2026-12-26T21:30:32.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
@@ -565,58 +548,77 @@
           "author": ""
         },
         {
-          "id": "726fbcda9bab09f8",
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "titleZh": "为 OpenAI 的反资本主义诗人人工智能代理辩护",
-          "summary": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们优先考虑艺术和陪伴而感到高兴……",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "id": "bb1082a680524bf6",
+          "title": "It’s a tough time for influencers",
+          "titleZh": "对于网红来说，这是一个艰难的时期",
+          "summary": "大多数网红的财务前景急剧恶化。",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-24T22:32:42.000Z",
+          "publishedAt": "2026-12-26T20:56:38.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
             "科技公司"
           ],
-          "score": 65,
+          "score": 97,
           "sourceType": "rss",
           "cover": "",
           "author": ""
         },
         {
-          "id": "de386a0ffd87d7cc",
-          "title": "Why tech made us feel insane this year",
-          "titleZh": "为什么今年科技让我们感到抓狂",
-          "summary": "科技行业的怪诞之处每年都在变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。",
-          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "id": "648004bf3e4dd608",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "titleZh": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
+          "summary": "一项新研究表明，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但面对用户的抵触情绪，它们往往会放弃这些建议。",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-24T16:01:28.000Z",
+          "publishedAt": "2026-12-26T18:25:12.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
             "科技公司"
           ],
-          "score": 53,
+          "score": 96,
           "sourceType": "rss",
           "cover": "",
           "author": ""
         },
         {
-          "id": "ffa825bf02b1b8d6",
-          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-          "titleZh": "Maven Pet 跟踪您爱犬的生命体征，以便您通过人工智能仔细分析这些数据",
-          "summary": "Maven Pet 通过聊天机器人将宠物的项圈变成 Fitbit。",
-          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "id": "2dff7ad8199bb7ae",
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "titleZh": "来自 Disrupt Startup Battlefield 的 17 家顶级汽车、交通、航天和国防科技初创公司",
+          "summary": "每年，TechCrunch 的 Startup Battlefield 路演大赛都会吸引数千名参赛者。以下是汽车/交通和太空领域的 Startup Battlefield 完整名单……",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com/",
-          "publishedAt": "2026-12-24T16:38:02.000Z",
+          "publishedAt": "2026-12-26T16:00:00.000Z",
           "category": "product",
           "tags": [
             "产品/商业",
             "科技公司"
           ],
-          "score": 51,
+          "score": 92,
+          "sourceType": "rss",
+          "cover": "",
+          "author": ""
+        },
+        {
+          "id": "5eade9f164b67d24",
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "titleZh": "Disrupt Startup Battlefield 的 18 家顶级农业、食品、能源和清洁技术初创企业",
+          "summary": "每年，TechCrunch 的 Startup Battlefield 路演大赛都会吸引数千名参赛者。以下是食品/农业科技和清洁能源类别的最佳初创企业。",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/",
+          "publishedAt": "2026-12-26T15:00:00.000Z",
+          "category": "product",
+          "tags": [
+            "产品/商业",
+            "科技公司"
+          ],
+          "score": 91,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -660,7 +662,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 102,
+          "score": 63,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -679,7 +681,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 102,
+          "score": 63,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -698,7 +700,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 72,
+          "score": 55,
           "sourceType": "rss",
           "cover": "",
           "author": ""
@@ -707,7 +709,7 @@
           "id": "52ae84e23c618040",
           "title": "What happens when our tools start thinking with us?",
           "titleZh": "当我们的工具开始与我们一同思考时，会发生什么？",
-          "summary": "关于我们用来思考的事物、产生想法的条件，以及我们可能成为的创作者类型。在 UX Collective 上继续阅读 »",
+          "summary": "关于我们用来思考的事物、产生想法的条件，以及我们可能成为的创作者类型。继续在 UX Collective 上阅读 »",
           "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
           "source": "UX Collective",
           "sourceUrl": "https://uxdesign.cc/",
@@ -717,7 +719,7 @@
             "设计/UI",
             "交互设计"
           ],
-          "score": 65,
+          "score": 60,
           "sourceType": "rss",
           "cover": "https://cdn-images-1.medium.com/max/1536/1*c2d_zmZLF0G00YlWLWNWGw.png",
           "author": ""
@@ -768,105 +770,31 @@
       "description": "适合快速知道今天大家在讨论什么，不负责替你下结论",
       "items": [
         {
-          "id": "f49ada73685b0ec5",
-          "title": "给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时",
-          "summary": "前两天刚在 V 站发了业余手搓的小站，昨晚圣诞夜（18:37 - 21:30）就喜提一位大佬长达 3小时的实战安全教学：先是几十个美、德、加轮换代理 IP 扫了一轮后台目录，接着轮流撞订单查询和管理后台登录（还好 Cloudflare 挡了一波）；后面大佬换了正常浏览器标识，连过了我自绘的 8 次图形验证码，换着 5 个 IP…",
-          "url": "https://www.v2ex.com/t/1267738#reply1",
+          "id": "5facb0e27b7807fd",
+          "title": "codex: 无法显示此回复 我们会格外谨慎地处理某些网络安全请求。开展经授权的安全工作时，可使用可信访问",
+          "summary": "什么原因？每次出现只有新开对话，没有办法继续了",
+          "url": "https://www.v2ex.com/t/1267891#reply3",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-26T01:56:23.000Z",
+          "publishedAt": "2026-12-27T00:46:21.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
             "开发者社区"
           ],
-          "score": 116,
+          "score": 109,
           "sourceType": "rss",
-          "cover": "https://i.imgur.com/EeaHMZS.png",
-          "author": "PanChan"
+          "cover": "https://i.imgur.com/B8OlOID.jpeg",
+          "author": "jiuzhougege"
         },
         {
-          "id": "ed5f371110d10737",
-          "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
-          "summary": "打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。让 codex 分析了下 zed 内存占用情况也是正常占用，那么为啥不就用 VSCode 呢🤣",
-          "url": "https://www.v2ex.com/t/1267730#reply6",
+          "id": "a4b7d2d423f2e1e9",
+          "title": "Tibo，gpt 明天还能再来一次重置吗",
+          "summary": "昨天用的很爽，今天放不开手脚啊",
+          "url": "https://www.v2ex.com/t/1267889#reply6",
           "source": "V2EX 技术",
           "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-26T01:10:08.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 114,
-          "sourceType": "rss",
-          "cover": "https://i.imgur.com/q30wbs6.png",
-          "author": "TirionHo"
-        },
-        {
-          "id": "ab8d248813839fbd",
-          "title": "为什么? chatgpt dot 居然不吃 token",
-          "summary": "用了几天 gpt，某天当天的额度用完了，但是 dot 还能干活，让他给 vx 发个消息，居然不用 token 完成了，又试了几下真是这样的。同样试了 dhs 的 computer-use 就不行，不懂什么原理，难道是在 pc 本机上跑了小模型?",
-          "url": "https://www.v2ex.com/t/1267735#reply1",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-26T01:41:30.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "开发者社区"
-          ],
-          "score": 114,
-          "sourceType": "rss",
-          "cover": "",
-          "author": "cirenbucunzai"
-        },
-        {
-          "id": "5157d22bee997771",
-          "title": "Bash is the only tool a coding agent needs",
-          "titleZh": "Bash 是编码代理所需的唯一工具",
-          "summary": "Hacker News 热帖，当前积分 52，评论 37。",
-          "url": "https://ytimesy.com/blog/bash-only",
-          "source": "Hacker News",
-          "sourceUrl": "https://news.ycombinator.com/",
-          "publishedAt": "2026-12-26T00:25:10.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "工程效率",
-            "Hacker News",
-            "讨论"
-          ],
-          "score": 111,
-          "sourceType": "api"
-        },
-        {
-          "id": "e48a4f532117a69e",
-          "title": "Dolphin Progress Release 2612",
-          "titleZh": "Dolphin Progress 版本 2612",
-          "summary": "Hacker News 热帖，当前积分 17，评论 3。",
-          "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-          "source": "Hacker News",
-          "sourceUrl": "https://news.ycombinator.com/",
-          "publishedAt": "2026-12-26T00:37:41.000Z",
-          "category": "industry",
-          "tags": [
-            "行业热点",
-            "工程效率",
-            "Hacker News",
-            "讨论"
-          ],
-          "score": 111,
-          "sourceType": "api"
-        },
-        {
-          "id": "98c7c18b3d358b54",
-          "title": "早上重置了，明天 8 点前还有一次重置，中午午还有一张重置卡过期",
-          "summary": "用不完了，做点啥好呢？",
-          "url": "https://www.v2ex.com/t/1267728#reply5",
-          "source": "V2EX 技术",
-          "sourceUrl": "https://www.v2ex.com/?tab=tech",
-          "publishedAt": "2026-12-26T00:51:39.000Z",
+          "publishedAt": "2026-12-27T00:29:09.000Z",
           "category": "industry",
           "tags": [
             "行业热点",
@@ -875,7 +803,82 @@
           "score": 108,
           "sourceType": "rss",
           "cover": "",
-          "author": "jiuzhougege"
+          "author": "lxhcool"
+        },
+        {
+          "id": "a0cae25c6c31f8de",
+          "title": "The Art of the Holzhausen",
+          "titleZh": "霍尔茨豪森的艺术",
+          "summary": "Hacker News 热帖，当前积分 29，评论 5。",
+          "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+          "source": "Hacker News",
+          "sourceUrl": "https://news.ycombinator.com/",
+          "publishedAt": "2026-12-26T23:19:56.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "工程效率",
+            "Hacker News",
+            "讨论"
+          ],
+          "score": 109,
+          "sourceType": "api"
+        },
+        {
+          "id": "aaaffeebe1bbf99b",
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "titleZh": "Qwen3-32B 中是否已经解决了缓冲区溢出检测问题？",
+          "summary": "Hacker News 热帖，当前积分 120，评论 24。",
+          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "source": "Hacker News",
+          "sourceUrl": "https://news.ycombinator.com/",
+          "publishedAt": "2026-12-26T21:18:28.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "工程效率",
+            "Hacker News",
+            "讨论"
+          ],
+          "score": 106,
+          "sourceType": "api"
+        },
+        {
+          "id": "431239aaa1a38330",
+          "title": "UK Pirate Radio – Archive of British pirate radio stations",
+          "titleZh": "英国盗版电台 – 英国盗版电台档案",
+          "summary": "Hacker News 热帖，当前积分 130，评论 39。",
+          "url": "https://ukpirateradio.co.uk/",
+          "source": "Hacker News",
+          "sourceUrl": "https://news.ycombinator.com/",
+          "publishedAt": "2026-12-26T20:44:20.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "工程效率",
+            "Hacker News",
+            "讨论"
+          ],
+          "score": 105,
+          "sourceType": "api"
+        },
+        {
+          "id": "b7e5f799a7512510",
+          "title": "Debian anacron 遭到精心设计的后门攻击，影响 2.3-46 ~ 2.3-53",
+          "summary": "Google 研究人员披露了更多细节 bug report, pull request 是同一人 后门用于本地用户提权到 root 需要特定 sha256 的原始数据触发 d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d 比上一次 xzutils 的后门…",
+          "url": "https://www.v2ex.com/t/1267883#reply2",
+          "source": "V2EX 技术",
+          "sourceUrl": "https://www.v2ex.com/?tab=tech",
+          "publishedAt": "2026-12-26T18:43:25.000Z",
+          "category": "industry",
+          "tags": [
+            "行业热点",
+            "开发者社区"
+          ],
+          "score": 104,
+          "sourceType": "rss",
+          "cover": "",
+          "author": "pingdog"
         }
       ]
     }
@@ -898,15 +901,15 @@
     },
     {
       "tag": "行业热点",
-      "count": 19
+      "count": 18
+    },
+    {
+      "tag": "工具/网站",
+      "count": 12
     },
     {
       "tag": "设计/UI",
       "count": 12
-    },
-    {
-      "tag": "工具/网站",
-      "count": 11
     },
     {
       "tag": "产品/商业",
@@ -921,15 +924,15 @@
       "count": 8
     },
     {
-      "tag": "开发者社区",
+      "tag": "效率",
+      "count": 6
+    },
+    {
+      "tag": "新产品",
       "count": 6
     },
     {
       "tag": "交互设计",
-      "count": 6
-    },
-    {
-      "tag": "效率",
       "count": 6
     },
     {
@@ -941,11 +944,11 @@
       "count": 6
     },
     {
-      "tag": "科技公司",
+      "tag": "开发者社区",
       "count": 5
     },
     {
-      "tag": "新产品",
+      "tag": "科技公司",
       "count": 5
     },
     {
